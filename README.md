@@ -45,4 +45,12 @@ For GitHub Pages, use Settings → Pages → Deploy from a branch → main / (ro
 
 ## Rights
 
-TAMABOT MUTATION by Tamabot. For software permissions, contact [Tamabot](https://tamabot.bandcamp.com/). No additional software license is granted here.
+TAMABOT MUTATION is available under the [Tamabot Music License 1.0](./LICENSE). Personal and professional use, including commercial music releases, is free. Private modifications are permitted. Redistribution or sale of the software requires permission from [Tamabot](https://tamabot.bandcamp.com/). Third-party samples retain their own terms.
+
+## Derechos
+
+La [licencia Tamabot Music 1.0](./LICENSE) permite el uso personal y profesional gratuito, la publicación comercial de música y las modificaciones privadas. Redistribuir o vender el software requiere autorización de Tamabot. Los samples de terceros conservan sus propias condiciones.
+
+## Droits
+
+La [licence Tamabot Music 1.0](./LICENSE) autorise gratuitement l’usage personnel et professionnel, la publication commerciale de musique et les modifications privées. La redistribution ou la vente du logiciel nécessite l’autorisation de Tamabot. Les samples tiers restent soumis à leurs propres conditions.

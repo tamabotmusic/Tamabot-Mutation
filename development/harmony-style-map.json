@@ -1,0 +1,1211 @@
+{
+  "schema": 1,
+  "description": "Initial style family ranking, not yet integrated. Scale compatibility must be checked separately.",
+  "styles": {
+    "Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Dark Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Drone": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Space Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Berlin School": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Detroit Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Minimal": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Dub Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Acid Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Industrial": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Hypnotic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Deep House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Chicago House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Acid House": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Microhouse": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Progressive House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "IDM": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Glitch": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Braindance": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Experimental": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Glitch Hop": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Detroit Electro": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Electro Funk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Dark Electro": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Drum & Bass": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Jungle": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Breakbeat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Dubstep": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "UK Garage": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Footwork": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Trip Hop": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Chillout": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Lo-Fi": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Ambient Dub": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Psytrance": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Goa": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Progressive Trance": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Generative": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Musique concrète": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Noise": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Granular": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Polyrhythmic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Synthwave": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Krautrock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "EBM": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Electronica": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Leftfield": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Reggae / One Drop": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Roots Reggae": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Steppers": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Rockers": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Dub": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Digital Dub": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Dancehall": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Ragga": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Dubwise": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Reggae Fusion": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Reggaeton": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Hip Hop": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Boom Bap": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Old School Hip Hop": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "West Coast / G-Funk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Lo-Fi Hip Hop": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Jazz Rap": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Trap": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Drill": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Cloud Rap": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Abstract Hip Hop": [
+      "minor",
+      "jazz",
+      "modal"
+    ],
+    "Big Beat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Nu Skool Breaks": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Acid Breaks": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Progressive Breaks": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Electro Breaks": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Breakcore": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "UK Breaks": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Liquid DnB": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Neurofunk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Techstep": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Darkstep": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Jump Up": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Atmospheric DnB": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Ragga Jungle": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Intelligent DnB": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Drumfunk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Half-time DnB": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Minimal DnB": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Crossbreed": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "UK Funky": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Hard Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Peak Time Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Raw Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Melodic Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Industrial Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Hardgroove": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Bleep Techno": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Electroclash": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Italo Disco": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Hi-NRG": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Darkwave": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Coldwave": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Minimal Wave": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "New Beat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "EBM Revival": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Soulful House": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "French House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Disco House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Afro House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Organic House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Tribal House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Tech House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Jackin House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Garage House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Future House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Balearic Beat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Nu Disco": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Italo House": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Future Garage": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "2-Step": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Speed Garage": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Bassline": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "UK Bass": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Future Bass": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Wonky": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Purple Sound": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Grime": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Juke": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Electro Swing": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Broken Beat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Jungle Tekno": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Halftime Bass": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Deep Dubstep": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Bebop": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Cool Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Modal Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Free Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Nu Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Acid Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Spiritual Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Jazz Fusion": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Hard Bop": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Swing": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Gypsy Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Latin Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Smooth Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Jazz Ballad": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Avant-garde Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Jazz Funk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Progressive Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Post-Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Psychedelic Rock": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Shoegaze": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Math Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Art Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Space Rock": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Indie Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Garage Rock": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Post-Punk": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "New Wave": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Blues Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Stoner Rock": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Slowcore": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Dream Pop": [
+      "major",
+      "minor",
+      "modal"
+    ],
+    "Neo Soul": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Motown": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Northern Soul": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Gospel": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Future Soul": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "R&B": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Quiet Storm": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Deep Funk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "P-Funk": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Boogie": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Rare Groove": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Disco": [
+      "minor",
+      "jazz",
+      "major"
+    ],
+    "Philadelphia Soul": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Psychedelic Soul": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Electroacoustic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Avant-garde": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Aleatoric": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Microsound": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Minimalism": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Tape Music": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Sound Collage": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Onkyo": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Acousmatic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Lowercase": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Glitch Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Noise Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Spectral Music": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Process Music": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Plunderphonics": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Baroque": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Classical": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Romantic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Neo-Classical": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Contemporary Classical": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Chamber Music": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Symphonic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Impressionist": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Orchestral Minimalism": [
+      "modal",
+      "minor",
+      "ambient"
+    ],
+    "Modern Composition": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "String Ensemble": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Sacred Choral": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Felt Piano": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Nordic Ambient": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Melancholic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Intimate Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Dreamscape": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Cinematic": [
+      "ambient",
+      "modal",
+      "minor"
+    ],
+    "Suspense": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Horror": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Sci-Fi": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Epic": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Noir": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Dystopian": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Emotional": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Pastoral": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Meditative": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Documentary Score": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Action Score": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Mystery Score": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Afrobeat": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Afrobeats": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Gnawa": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Flamenco": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Bossa Nova": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Samba": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Indian Classical": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Balkan": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Arabic Fusion": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Highlife": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Soukous": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Cumbia": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Salsa": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Tango": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Fado": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Gamelan Inspired": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Andean Fusion": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Ethio Jazz": [
+      "jazz",
+      "major",
+      "minor"
+    ],
+    "Desert Blues": [
+      "minor",
+      "modal",
+      "major"
+    ],
+    "Amapiano": [
+      "minor",
+      "modal",
+      "major"
+    ]
+  }
+}

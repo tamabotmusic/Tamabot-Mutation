@@ -6,6 +6,16 @@
 
 The online link becomes available when GitHub Pages is enabled.
 
+## Readable source / Código legible / Code lisible
+
+[**Tamabot_Mutation_v1.5.3_readable.html**](./Tamabot_Mutation_v1.5.3_readable.html)
+
+- **EN:** Formatted, non-minified JavaScript for easier reading. Same instrument version 1.5.3.
+- **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
+- **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
+
+The main online instrument continues to use `index.html`.
+
 ## English
 
 A generative audio instrument for the browser, with sampling, granular synthesis, sequencing, effects and MIDI input.

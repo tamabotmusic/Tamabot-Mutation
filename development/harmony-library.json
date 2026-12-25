@@ -1,0 +1,2870 @@
+{
+  "schema": 1,
+  "description": "Candidate diatonic degree sequences with tertian chord extensions. Scale compatibility and style ranking must be validated by the integration layer. These are 60 family-specific templates with four voicings each, not 240 unique root sequences.",
+  "entries": [
+    {
+      "id": "major-1-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-1-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-1-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-1-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-2-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-2-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-2-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-2-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-3-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-3-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-3-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-3-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-4-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        6,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-4-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        6,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-4-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        6,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-4-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        4,
+        6,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-5-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-5-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-5-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-5-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-6-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-6-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-6-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-6-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-7-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-7-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-7-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-7-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-8-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        4,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-8-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        4,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-8-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        4,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-8-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        5,
+        4,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-9-triad",
+      "family": "major",
+      "degrees": [
+        6,
+        4,
+        1,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-9-seventh",
+      "family": "major",
+      "degrees": [
+        6,
+        4,
+        1,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-9-ninth",
+      "family": "major",
+      "degrees": [
+        6,
+        4,
+        1,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-9-eleventh",
+      "family": "major",
+      "degrees": [
+        6,
+        4,
+        1,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-10-triad",
+      "family": "major",
+      "degrees": [
+        4,
+        1,
+        5,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-10-seventh",
+      "family": "major",
+      "degrees": [
+        4,
+        1,
+        5,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-10-ninth",
+      "family": "major",
+      "degrees": [
+        4,
+        1,
+        5,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-10-eleventh",
+      "family": "major",
+      "degrees": [
+        4,
+        1,
+        5,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-11-triad",
+      "family": "major",
+      "degrees": [
+        2,
+        5,
+        1,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-11-seventh",
+      "family": "major",
+      "degrees": [
+        2,
+        5,
+        1,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-11-ninth",
+      "family": "major",
+      "degrees": [
+        2,
+        5,
+        1,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-11-eleventh",
+      "family": "major",
+      "degrees": [
+        2,
+        5,
+        1,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "major-12-triad",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        6,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "major-12-seventh",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        6,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "major-12-ninth",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        6,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "major-12-eleventh",
+      "family": "major",
+      "degrees": [
+        1,
+        3,
+        6,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-1-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        3,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-1-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        3,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-1-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        3,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-1-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        3,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-2-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-2-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-2-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-2-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-3-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        6,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-3-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        6,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-3-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        6,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-3-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        6,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-4-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        7,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-4-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        7,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-4-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        7,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-4-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        7,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-5-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        7,
+        3
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-5-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        7,
+        3
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-5-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        7,
+        3
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-5-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        7,
+        3
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-6-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-6-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-6-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-6-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        6,
+        4,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-7-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        4,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-7-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        4,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-7-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        4,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-7-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        7,
+        4,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-8-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-8-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-8-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-8-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        5,
+        6,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-9-triad",
+      "family": "minor",
+      "degrees": [
+        6,
+        7,
+        1,
+        3
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-9-seventh",
+      "family": "minor",
+      "degrees": [
+        6,
+        7,
+        1,
+        3
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-9-ninth",
+      "family": "minor",
+      "degrees": [
+        6,
+        7,
+        1,
+        3
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-9-eleventh",
+      "family": "minor",
+      "degrees": [
+        6,
+        7,
+        1,
+        3
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-10-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-10-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-10-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-10-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-11-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-11-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-11-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-11-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "minor-12-triad",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "minor-12-seventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "minor-12-ninth",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "minor-12-eleventh",
+      "family": "minor",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-1-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        1,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-1-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        1,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-1-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        1,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-1-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        1,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-2-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-2-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-2-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-2-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-3-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        1,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-3-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        1,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-3-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        1,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-3-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        1,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-4-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        1,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-4-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        1,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-4-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        1,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-4-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        1,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-5-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-5-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-5-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-5-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-6-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        1,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-6-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        1,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-6-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        1,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-6-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        1,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-7-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        5,
+        1,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-7-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        5,
+        1,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-7-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        5,
+        1,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-7-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        5,
+        1,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-8-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-8-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-8-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-8-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-9-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        4,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-9-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        4,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-9-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        4,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-9-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        7,
+        4,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-10-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        4,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-10-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        4,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-10-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        4,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-10-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        3,
+        4,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-11-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-11-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-11-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-11-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        4,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "modal-12-triad",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        7,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "modal-12-seventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        7,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "modal-12-ninth",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        7,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "modal-12-eleventh",
+      "family": "modal",
+      "degrees": [
+        1,
+        6,
+        7,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-1-triad",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-1-seventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-1-ninth",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-1-eleventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-2-triad",
+      "family": "jazz",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-2-seventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-2-ninth",
+      "family": "jazz",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-2-eleventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        6,
+        2,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-3-triad",
+      "family": "jazz",
+      "degrees": [
+        3,
+        6,
+        2,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-3-seventh",
+      "family": "jazz",
+      "degrees": [
+        3,
+        6,
+        2,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-3-ninth",
+      "family": "jazz",
+      "degrees": [
+        3,
+        6,
+        2,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-3-eleventh",
+      "family": "jazz",
+      "degrees": [
+        3,
+        6,
+        2,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-4-triad",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        3,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-4-seventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        3,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-4-ninth",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        3,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-4-eleventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        3,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-5-triad",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-5-seventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-5-ninth",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-5-eleventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-6-triad",
+      "family": "jazz",
+      "degrees": [
+        1,
+        2,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-6-seventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        2,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-6-ninth",
+      "family": "jazz",
+      "degrees": [
+        1,
+        2,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-6-eleventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        2,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-7-triad",
+      "family": "jazz",
+      "degrees": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-7-seventh",
+      "family": "jazz",
+      "degrees": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-7-ninth",
+      "family": "jazz",
+      "degrees": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-7-eleventh",
+      "family": "jazz",
+      "degrees": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-8-triad",
+      "family": "jazz",
+      "degrees": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-8-seventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-8-ninth",
+      "family": "jazz",
+      "degrees": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-8-eleventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-9-triad",
+      "family": "jazz",
+      "degrees": [
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-9-seventh",
+      "family": "jazz",
+      "degrees": [
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-9-ninth",
+      "family": "jazz",
+      "degrees": [
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-9-eleventh",
+      "family": "jazz",
+      "degrees": [
+        6,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-10-triad",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-10-seventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-10-ninth",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-10-eleventh",
+      "family": "jazz",
+      "degrees": [
+        2,
+        5,
+        1,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-11-triad",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        2,
+        5
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-11-seventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        2,
+        5
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-11-ninth",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        2,
+        5
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-11-eleventh",
+      "family": "jazz",
+      "degrees": [
+        1,
+        4,
+        2,
+        5
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "jazz-12-triad",
+      "family": "jazz",
+      "degrees": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "jazz-12-seventh",
+      "family": "jazz",
+      "degrees": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "jazz-12-ninth",
+      "family": "jazz",
+      "degrees": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "jazz-12-eleventh",
+      "family": "jazz",
+      "degrees": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-1-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-1-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-1-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-1-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-2-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-2-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-2-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-2-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-3-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        3
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-3-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        3
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-3-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        3
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-3-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        3
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-4-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-4-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-4-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-4-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-5-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-5-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-5-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-5-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-6-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        7,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-6-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        7,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-6-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        7,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-6-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        7,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-7-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        2
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-7-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        2
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-7-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        2
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-7-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        2
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-8-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-8-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-8-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-8-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        3,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-9-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        4
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-9-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        4
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-9-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        4
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-9-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        6,
+        4
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-10-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        2
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-10-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        2
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-10-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        2
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-10-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        5,
+        2
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-11-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        7
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-11-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        7
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-11-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        7
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-11-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        4,
+        7
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    },
+    {
+      "id": "ambient-12-triad",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        6
+      ],
+      "stack": 3,
+      "quality": "triad"
+    },
+    {
+      "id": "ambient-12-seventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        6
+      ],
+      "stack": 4,
+      "quality": "seventh"
+    },
+    {
+      "id": "ambient-12-ninth",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        6
+      ],
+      "stack": 5,
+      "quality": "ninth"
+    },
+    {
+      "id": "ambient-12-eleventh",
+      "family": "ambient",
+      "degrees": [
+        1,
+        2,
+        6
+      ],
+      "stack": 6,
+      "quality": "eleventh"
+    }
+  ]
+}

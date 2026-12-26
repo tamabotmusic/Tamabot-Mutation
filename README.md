@@ -1,12 +1,19 @@
 # TAMABOT MUTATION
 
-**Version 1.5.3 — Web instrument by Tamabot**
+**Version 1.6 — Studio · Web instrument by Tamabot**
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-The online link becomes available when GitHub Pages is enabled.
+[Download the standalone HTML](./Tamabot_Mutation_v1.6.html) · [Previous stable version 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
 
-## Readable source / Código legible / Code lisible
+## What's new in 1.6 / Novedades / Nouveautés
+
+- **EN:** Studio interface with horizontal track navigation, Essential / All controls views, module search and Focus editor. Extended style-linked harmonic progressions, independent kick/snare/hi-hat synthesis, track source and fragment selection, and expanded sound and effect controls.
+- **ES:** Interfaz Studio con navegación horizontal por pistas, vistas Esencial / Todos los controles, búsqueda de módulos y editor ampliable. Progresiones armónicas ampliadas vinculadas al estilo, síntesis independiente de kick, caja y charles, selección de fuentes y fragmentos por pista y controles de sonido y efectos ampliados.
+- **FR :** Interface Studio avec navigation horizontale par piste, vues Essentiel / Tous les réglages, recherche de modules et agrandissement de l'éditeur. Progressions harmoniques enrichies liées au style, synthèse indépendante de la grosse caisse, de la caisse claire et du charleston, choix des sources et fragments par piste et réglages audio et d'effets enrichis.
+
+
+## Archived readable source (1.5.3) / Código legible archivado / Code lisible archivé
 
 [**Tamabot_Mutation_v1.5.3_readable.html**](./Tamabot_Mutation_v1.5.3_readable.html)
 
@@ -14,7 +21,7 @@ The online link becomes available when GitHub Pages is enabled.
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument continues to use `index.html`.
+The main online instrument uses the official 1.6 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

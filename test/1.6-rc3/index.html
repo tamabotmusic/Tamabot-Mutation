@@ -12889,6 +12889,35 @@ refresh();
  #retro57#retro57 #rmix{grid-template-columns:repeat(6,minmax(120px,1fr)) minmax(160px,1fr)!important;overflow-x:auto!important}
  #retro57#retro57 #rbody #rwork[data-page=MASTER]>:is(#midiPanel412,#routing147){grid-column:1/-1!important}
 }
+/* Refinements from the live Chrome layout audit. */
+@media(min-width:1200px){
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]:has(>#trackSources158:not(.ux173hidden))> :is(#trackSources158,[data-block128=source],[data-block128=amp]){grid-column:span 4!important}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]>#trackSources158>div{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-items:end!important}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]>#trackSources158>div>label{margin:0!important;min-width:0!important}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]>#trackSources158>div>label>:is(select,input){width:100%!important}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]>#trackSources158>div>button{grid-column:1/-1!important;min-height:31px}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]:not(:has(>[data-block128=stereo]:not(.ux173hidden)))> :is([data-block128=smart],[data-block128=gain]){grid-column:span 6!important}
+ #retro57#retro57 #rbody #rwork[data-page=SOUND]>[data-block128=drum]{grid-column:span 4!important}
+}
+#retro57#retro57 #rbody #rwork[data-page]:has(>.rmodule:not(.ux173hidden)):not(:has(>.rmodule:not(.ux173hidden)~.rmodule:not(.ux173hidden)))>.rmodule:not(.ux173hidden){grid-column:1/-1!important}
+#retro57#retro57 #rbody #rwork[data-page]:has(>.rmodule:not(.ux173hidden)):not(:has(>.rmodule:not(.ux173hidden)~.rmodule:not(.ux173hidden)))>.rmodule:not(.ux173hidden)>.rcontrols{max-width:1000px!important;margin:auto!important}
+#retro57#retro57 :is(#rsteps,.drumCells151):not(:has(>button:nth-child(33):not([hidden]))){grid-template-columns:repeat(32,minmax(0,1fr))!important}
+#retro57#retro57 :is(#rsteps,.drumCells151):not(:has(>button:nth-child(17):not([hidden]))){grid-template-columns:repeat(16,minmax(0,1fr))!important}
+#retro57#retro57 :is(#rsteps,.drumCells151):not(:has(>button:nth-child(9):not([hidden]))){grid-template-columns:repeat(8,minmax(0,1fr))!important}
+#retro57#retro57 #drumGrid151 .drumCells151 button{min-height:24px!important;border-radius:3px!important;font-variant-numeric:tabular-nums}
+#retro57#retro57 #drumGrid151 .drumCells151 button:nth-child(4n+1){border-left:2px solid #758297!important}
+#retro57#retro57 #rside button:not(.active):not([aria-pressed=true]):hover{background:#242d38!important;border-color:var(--c,#fff)!important}
+#retro57#retro57 #rhead input[type=range]{accent-color:#e4e9f1!important}
+#retro57#retro57 #rhead .rdial{background:conic-gradient(from 225deg,#eef2f8 0deg var(--a),#424d5a var(--a) 270deg,transparent 270deg)!important}
+#retro57#retro57 #rhead .rdial:before{background:linear-gradient(145deg,#465260,#222933)!important;border:1px solid #5b6878!important;box-shadow:none!important}
+#mutationWelcome{background:#1b222d!important;color:#e8edf5!important;border:1px solid #465365!important;border-radius:8px!important;font-family:system-ui,-apple-system,sans-serif!important}
+#mutationWelcome::backdrop{background:#0b0e13d9!important}
+#mutationWelcome h2{color:#f4f7fb!important;letter-spacing:.3px!important}
+#mutationWelcome button{background:#eef3f8!important;color:#141923!important;border-radius:4px!important}
+#mutationWelcome .welcomeGuide14{background:#222b37!important;color:#e8edf5!important;border:1px solid #59687c!important}
+@media(max-width:850px){
+ #retro57#retro57 :is(#rsteps,.drumCells151):has(>button:nth-child(17):not([hidden])){grid-template-columns:repeat(16,minmax(0,1fr))!important}
+}
 
 </style>
 <script id="studio174script">

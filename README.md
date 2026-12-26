@@ -1,12 +1,18 @@
 # TAMABOT MUTATION
 
-**Latest official version: 1.6.1 — Studio · Web instrument by Tamabot**
+**Latest official version: 1.6.2 — Studio · Web instrument by Tamabot**
 
-**EN:** 1.6.1 is the current stable release. **ES:** 1.6.1 es la versión oficial estable actual. **FR :** 1.6.1 est la version officielle stable actuelle.
+**EN:** 1.6.2 is the current stable release. **ES:** 1.6.2 es la versión oficial estable actual. **FR :** 1.6.2 est la version officielle stable actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 1.6.1 HTML**](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 1.6.2 HTML**](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 1.6.2 / Novedades de 1.6.2 / Nouveautés de la 1.6.2
+
+- **EN:** Smart Tuning (OFF / SCALE / STRICT) for pitched tracks, globally or individually. STRICT rejects unreliable fragments and limits pitch drift; some steps may be silent. Audio-clock playhead follows each track's rhythm, including silent steps. Clearer contextual help and automatic hiding of redundant Essential / All controls buttons. Updated guide in English, Spanish and French.
+- **ES:** Afinación inteligente (OFF / SCALE / STRICT) global y por pista tonal. STRICT descarta fragmentos poco fiables y limita las desviaciones de afinación; algunos pasos pueden quedar en silencio. Indicador de reproducción sincronizado con el reloj de audio de cada pista, incluidos los pasos silenciosos. Ayuda contextual mejorada y ocultación automática de los botones Esencial / Todos los controles cuando son redundantes. Guía actualizada en inglés, español y francés.
+- **FR :** Accordage intelligent (OFF / SCALE / STRICT), global et par piste tonale. STRICT écarte les fragments peu fiables et limite les écarts de hauteur ; certains pas peuvent rester silencieux. Indicateur de lecture synchronisé sur l'horloge audio de chaque piste, y compris les pas silencieux. Aide contextuelle améliorée et masquage automatique des boutons Essentiel / Tous les réglages lorsqu'ils sont redondants. Guide actualisé en anglais, espagnol et français.
 
 ## New in 1.6.1 / Novedades de 1.6.1 / Nouveautés de la 1.6.1
 
@@ -29,7 +35,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 1.6.1 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 1.6.2 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

@@ -1,12 +1,20 @@
 # TAMABOT MUTATION
 
-**Version 1.6 — Studio · Web instrument by Tamabot**
+**Latest official version: 1.6.1 — Studio · Web instrument by Tamabot**
+
+**EN:** 1.6.1 is the current stable release. **ES:** 1.6.1 es la versión oficial estable actual. **FR :** 1.6.1 est la version officielle stable actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[Download the standalone HTML](./Tamabot_Mutation_v1.6.html) · [Previous stable version 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 1.6.1 HTML**](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
 
-## What's new in 1.6 / Novedades / Nouveautés
+## New in 1.6.1 / Novedades de 1.6.1 / Nouveautés de la 1.6.1
+
+- **EN:** Compact Kick, Snare and Hi-hat mixer alongside the sequencer Division control, with independent volume, pan, mute and solo. Volume and pan share the Independent Drum Synthesis settings. Projects and scenes save the new controls.
+- **ES:** Mini mezclador de bombo, caja y charles junto a Division en el secuenciador, con volumen, panorama, Mute y Solo independientes. Volumen y panorama comparten los controles de Síntesis independiente de batería. Los nuevos ajustes se guardan en proyectos y escenas.
+- **FR :** Mini-mixeur grosse caisse, caisse claire et charleston à côté de Division dans le séquenceur : volume, panoramique, mute et solo indépendants. Volume et panoramique utilisent les paramètres de synthèse de batterie indépendante. Les réglages sont conservés dans les projets et scènes.
+
+## What's new in 1.6 / Novedades de 1.6 / Nouveautés de la 1.6
 
 - **EN:** Studio interface with horizontal track navigation, Essential / All controls views, module search and Focus editor. Extended style-linked harmonic progressions, independent kick/snare/hi-hat synthesis, track source and fragment selection, and expanded sound and effect controls.
 - **ES:** Interfaz Studio con navegación horizontal por pistas, vistas Esencial / Todos los controles, búsqueda de módulos y editor ampliable. Progresiones armónicas ampliadas vinculadas al estilo, síntesis independiente de kick, caja y charles, selección de fuentes y fragmentos por pista y controles de sonido y efectos ampliados.
@@ -21,7 +29,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 1.6 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 1.6.1 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

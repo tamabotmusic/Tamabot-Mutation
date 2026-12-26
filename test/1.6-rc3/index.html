@@ -12918,6 +12918,11 @@ refresh();
 @media(max-width:850px){
  #retro57#retro57 :is(#rsteps,.drumCells151):has(>button:nth-child(17):not([hidden])){grid-template-columns:repeat(16,minmax(0,1fr))!important}
 }
+/* Avoid duplicate MIDI assignments only while the dedicated panel is mounted. */
+#retro57#retro57 #rwork:has(>#midiPanel412)>[data-block128=midi] .rcontrols>:is([data-source^="midiMode412_"],[data-source^="midiChannel412_"],[data-source^="midiDrum413_"],[data-source="midiPerc413"]){display:none!important}
+#retro57#retro57 #rwork #midiPanel412>div:has(>select[data-midi412^="midiMode412_"]){display:grid!important;grid-template-columns:minmax(85px,1fr) minmax(100px,1fr) minmax(56px,.6fr)!important;gap:8px!important;align-items:center!important}
+#retro57#retro57 #rwork #midiPanel412>div:has(>select[data-midi412^="midiMode412_"])>b{min-width:0!important}
+#retro57#retro57 #rhead .studioStatus{flex:1 1 155px;min-width:0;text-align:right;font-size:11px;color:#c5d0dc}
 
 </style>
 <script id="studio174script">
@@ -12934,7 +12939,14 @@ let focused=false;
 function refreshFocus(){focus.textContent=focused?tr(['Restore workspace','Restaurar espacio','Rétablir espace']):tr(['Focus editor','Ampliar editor','Agrandir éditeur']);focus.setAttribute('aria-pressed',String(focused));ui.classList.toggle('studioFocusOn',focused);}
 focus.onclick=()=>{focused=!focused;refreshFocus();};
 let scheduled=false;
-function mount(){scheduled=false;const bar=document.getElementById('ux173bar');if(bar&&!focus.isConnected){bar.append(focus);refreshFocus();} }
+function labelMidi(){
+ const names=['Drum Kit','Bass','Melody','Texture','Chords','Perc FX'],drums=['Kick','Snare','Hi-hat'];
+ for(const n of work.querySelectorAll('#midiPanel412 select[data-midi412]')){
+  let k=n.dataset.midi412,i=Number(k.split('_').at(-1)),label=k.startsWith('midiMode')?names[i]+' · MIDI mode':k.startsWith('midiChannel')?names[i]+' · MIDI channel':k.startsWith('midiDrum')?drums[i]+' · MIDI note':'Perc FX · MIDI mapping';
+  if(n.getAttribute('aria-label')!==label)n.setAttribute('aria-label',label);
+ }
+}
+function mount(){scheduled=false;const bar=document.getElementById('ux173bar');if(bar&&!focus.isConnected){bar.append(focus);refreshFocus();}labelMidi();}
 function schedule(){if(!scheduled){scheduled=true;queueMicrotask(mount)}}
 new MutationObserver(schedule).observe(work,{childList:true});
 window.addEventListener('mutationlanguage',()=>{refreshFocus();syncFaders()});
@@ -12947,7 +12959,20 @@ function syncFaders(){
 }
 function setValue(input,output,pan){const raw=Number(input.value);const v=pan?(raw===0?'C':Math.abs(raw)+(raw<0?'L':'R')):input.value;if(output.textContent!==v)output.textContent=v}
 for(const button of head.querySelectorAll('button'))if(button.textContent.trim()==='GLOBAL RESET')button.classList.add('studioDanger');
-syncFaders();mount();
+// The engine's last notification can remain "Reproduciendo" after Stop.
+ // Present an accurate transport state without touching that notification or engine.
+ const legacyStatus=document.getElementById('rstatus'),play=head.querySelector('[data-source="play"]');
+ if(legacyStatus&&play){
+  const stopped=document.createElement('span');stopped.className='studioStatus';stopped.setAttribute('role','status');legacyStatus.after(stopped);
+  function syncStatus(){
+   const stale=play.getAttribute('aria-pressed')==='false'&&/^(Reproduciendo|Playing|Lecture en cours)$/i.test(legacyStatus.textContent.trim());
+   stopped.textContent=tr(['Stopped','Detenido','Arrêté']);stopped.hidden=!stale;legacyStatus.hidden=stale;
+  }
+  new MutationObserver(syncStatus).observe(legacyStatus,{childList:true,characterData:true,subtree:true});
+  new MutationObserver(syncStatus).observe(play,{attributes:true,attributeFilter:['aria-pressed']});
+  window.addEventListener('mutationlanguage',syncStatus);syncStatus();
+ }
+ syncFaders();mount();
 })();
 
 </script>

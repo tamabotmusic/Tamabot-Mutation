@@ -1,12 +1,18 @@
 # TAMABOT MUTATION
 
-**Latest official version: 1.6.2 — Studio · Web instrument by Tamabot**
+**Latest official version: 1.6.3 — Studio · Web instrument by Tamabot**
 
-**EN:** 1.6.2 is the current stable release. **ES:** 1.6.2 es la versión oficial estable actual. **FR :** 1.6.2 est la version officielle stable actuelle.
+**EN:** 1.6.3 is the current stable release. **ES:** 1.6.3 es la versión oficial estable actual. **FR :** 1.6.3 est la version officielle stable actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 1.6.2 HTML**](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 1.6.3 HTML**](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 1.6.3 / Novedades de 1.6.3 / Nouveautés de la 1.6.3
+
+- **EN:** RANDOM HARMONY, beside KEY, generates new keys, scales, chord qualities, progressions, chord counts, inversions and harmonic tension with Soft / Medium / Wild intensity. Style-aware, scale-compatible chord selection keeps samples, patterns, tempo, effects and mixer settings intact. Independent harmony Undo/Redo (50 levels), respects progression lock. Updated contextual help and integrated manual.
+- **ES:** RANDOM HARMONY, junto a KEY, genera nuevas tonalidades, escalas, tipos de acorde, progresiones, número de acordes, inversiones y tensión armónica, con intensidad Suave / Media / Experimental. La selección de acordes respeta el estilo y la escala; conserva samples, patrones, tempo, efectos y mezclador. Deshacer/Rehacer armónico independiente (50 niveles), respetando el bloqueo de la progresión. Ayuda contextual y manual integrado actualizados.
+- **FR :** RANDOM HARMONY, à côté de KEY, génère de nouvelles tonalités, gammes, types d'accords, progressions, nombres d'accords, renversements et tensions harmoniques, avec trois intensités Douce / Moyenne / Expérimentale. Les accords respectent le style et la gamme ; les échantillons, motifs, tempo, effets et mixeur sont conservés. Annuler/Rétablir harmonique indépendant (50 niveaux), respectant le verrouillage de la progression. Aide contextuelle et manuel intégré actualisés.
 
 ## New in 1.6.2 / Novedades de 1.6.2 / Nouveautés de la 1.6.2
 
@@ -35,7 +41,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 1.6.2 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 1.6.3 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

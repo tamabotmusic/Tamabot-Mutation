@@ -1,12 +1,18 @@
 # TAMABOT MUTATION
 
-**Latest official version: 1.6.3 — Studio · Web instrument by Tamabot**
+**Latest official version: 1.6.4 — Sonic Diversity · Web instrument by Tamabot**
 
-**EN:** 1.6.3 is the current stable release. **ES:** 1.6.3 es la versión oficial estable actual. **FR :** 1.6.3 est la version officielle stable actuelle.
+**EN:** 1.6.4 is the current stable release. **ES:** 1.6.4 es la versión oficial estable actual. **FR :** 1.6.4 est la version officielle stable actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 1.6.3 HTML**](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 1.6.4 HTML**](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 1.6.4 / Novedades de 1.6.4 / Nouveautés de la 1.6.4
+
+- **EN:** Sonic Diversity (0–100%, default 65%) adapts timbre to the source sample, globally in MASTER or individually in each track's SOUND panel. Six sound characters (Auto, Original, Formant, Resonant, Spectral, Granular), contrasting fragment selection and less synthetic percussion coloration. NEW TIMBRE explores another profile without changing notes, rhythm or harmony. Updated contextual help and integrated manual.
+- **ES:** Diversidad sónica (0–100%, 65% por defecto) adapta el timbre al sample, globalmente en MASTER o individualmente en SOUND. Seis caracteres sonoros (Auto, Original, Formantes, Resonante, Espectral, Granular), selección de fragmentos más contrastados y percusión más fiel a la fuente. NUEVO TIMBRE explora otro perfil sin cambiar las notas, el ritmo ni la armonía. Ayuda contextual y manual integrado actualizados.
+- **FR :** Diversité sonore (0–100 %, 65 % par défaut) adapte le timbre au sample, globalement dans MASTER ou individuellement dans SOUND. Six caractères sonores (Auto, Original, Formants, Résonant, Spectral, Granulaire), choix de fragments plus contrastés et percussions plus fidèles à la source. NOUVEAU TIMBRE explore un autre profil sans modifier les notes, le rythme ni l'harmonie. Aide contextuelle et manuel intégré actualisés.
 
 ## New in 1.6.3 / Novedades de 1.6.3 / Nouveautés de la 1.6.3
 
@@ -41,7 +47,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 1.6.3 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 1.6.4 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

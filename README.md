@@ -1,12 +1,20 @@
 # TAMABOT MUTATION
 
-**Latest official version: 1.6.4 — Sonic Diversity · Web instrument by Tamabot**
+**Latest official version: 2.0 — Sample Synthesis & Performance · Web instrument by Tamabot**
 
-**EN:** 1.6.4 is the current stable release. **ES:** 1.6.4 es la versión oficial estable actual. **FR :** 1.6.4 est la version officielle stable actuelle.
+**EN:** 2.0 is the current official release. **ES:** 2.0 es la versión oficial actual. **FR :** 2.0 est la version officielle actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 1.6.4 HTML**](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 2.0 HTML**](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 2.0 / Novedades de 2.0 / Nouveautés de la 2.0
+
+- **EN:** Six new sample-derived engines (wavetable, additive, spectral, modal, cross and time stretch), Auto and Classic modes; independent gates and generation locks, seven performance macros, A/B morph, 30-step general Undo/Redo, random FX, macro automation and scene chaining. Improved FFT reuse and stereo balance. Updated contextual help and integrated manual. Previous projects use Classic by default.
+- **ES:** Seis motores derivados del sample (wavetable, aditivo, espectral, modal, cruzado y time stretch), modos Auto y Clásico; duraciones y bloqueos independientes, siete macros, morph A/B, 30 niveles de deshacer/rehacer general, FX aleatorios, automatización y encadenamiento de escenas. Optimización FFT y balance estéreo. Ayuda contextual y manual integrado actualizados. Los proyectos anteriores usan Clásico por defecto.
+- **FR :** Six moteurs dérivés du sample (table d’ondes, additif, spectral, modal, croisé et étirement temporel), modes Auto et Classique ; gates et verrous indépendants, sept macros, morphing A/B, 30 niveaux d’annulation/rétablissement général, FX aléatoires, automation et enchaînement de scènes. Optimisation FFT et balance stéréo. Aide contextuelle et manuel intégré actualisés. Les anciens projets utilisent Classique par défaut.
+
+[Development and verification notes / Notas de desarrollo y verificación / Notes de développement et vérification](./ROADMAP_2.0.md)
 
 ## New in 1.6.4 / Novedades de 1.6.4 / Nouveautés de la 1.6.4
 
@@ -47,7 +55,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 1.6.4 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 2.0 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

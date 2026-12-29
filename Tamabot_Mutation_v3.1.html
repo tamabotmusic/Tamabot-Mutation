@@ -14505,3 +14505,10 @@ function m2MergeLocked(previous,next,locks){if(!previous?.length||!next?.length|
  document.addEventListener('pointercancel',e=>finish(e,false),true);document.addEventListener('lostpointercapture',e=>finish(e,false),true);
 })();
 </script>
+<style>#retro57 #rhead [data-source=styleScope310]{min-width:118px;max-width:155px}#retro57 #rhead [data-source=styleScope310] select{width:100%;font-size:11px}#retro57 #rhead [data-source=styleScope310]>span{white-space:nowrap}</style>
+<script>
+(()=>{let last=-1;function translate310(){const lang=Number(window.mutationLanguage)||0;if(lang===last)return;last=lang;const names=[['RHYTHM ONLY','SOLO RITMO','RYTHME SEUL'],['FULL','COMPLETO','COMPLET'],['SOUND ONLY','SOLO SONIDO','SON SEUL']];const title=['STYLE MODE','MODO ESTILO','MODE STYLE'][lang];const help=['Rhythm only: changes pattern and tempo, preserves sound and FX. Sound only: changes sound and FX, preserves patterns and tempo. Full: both. Track locks apply.','Solo ritmo: cambia patrón y tempo, conserva sonido y FX. Solo sonido: cambia sonido y FX, conserva patrones y tempo. Completo: ambos. Respeta los bloqueos.','Rythme seul : modifie le rythme et le tempo, conserve le son et les effets. Son seul : modifie le son et les effets, conserve les motifs et le tempo. Complet : les deux. Respecte les verrous.'][lang];
+for(const e of [scope310,...document.querySelectorAll('[data-source=styleScope310] select')]){[...e.options].forEach((o,i)=>o.textContent=names[i][lang]);e.title=help;e.setAttribute('aria-label',title)}
+for(const f of document.querySelectorAll('[data-source=styleScope310]')){f.title=help;const label=f.querySelector('span');if(label)label.textContent=title}}
+translate310();setInterval(translate310,500)})();
+</script>

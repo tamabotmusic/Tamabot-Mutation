@@ -7,8 +7,8 @@ def sub(a,b):
  global s
  assert s.count(a)==1,(a[:120],s.count(a))
  s=s.replace(a,b)
-sub('v2.1 Beta 3</title>','v3.0</title>')
-sub('2.1 BETA 3','3.0')
+sub('v2.1 Beta 3</title>','v3.0 Preview</title>')
+sub('2.1 BETA 3','3.0 PREVIEW')
 # Insert pure functions after m212Spec and m212Defaults (using function declarations, initialization before config default calls)
 sub('const m211Layers=()=>',Path('universal300.js').read_text()+'\nconst m211Layers=()=>')
 sub('tracks:Array.from({length:6},(_,t)=>({engine:', 'tracks:Array.from({length:6},(_,t)=>({u300:u300Default(t),engine:')

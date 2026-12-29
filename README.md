@@ -1,12 +1,20 @@
 # TAMABOT MUTATION
 
-**Latest official version: 2.0 — Sample Synthesis & Performance · Web instrument by Tamabot**
+**Latest official version: 3.0 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
 
-**EN:** 2.0 is the current official release. **ES:** 2.0 es la versión oficial actual. **FR :** 2.0 est la version officielle actuelle.
+**EN:** 3.0 is the current official release. **ES:** 3.0 es la versión oficial actual. **FR :** 3.0 est la version officielle actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 2.0 HTML**](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 3.0 HTML**](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 3.0 / Novedades de 3.0 / Nouveautés de la 3.0
+
+- **EN:** Six tracks with four independent multimotor oscillators each (24 total), including Drum Synth, Percussion, Metallic and Transient engines. Granular synthesis is integrated into SOUND with independent window and stereo controls. SMART SOUND adapts synthesis engines and their parameters to 241 styles in 21 families, source analysis and track roles, respecting locks. Cleaner four-tab track editor, proportional ADSR graphs, filter frequency response, continuous fader dragging, and contextual help in English, Spanish and French.
+- **ES:** Seis pistas con cuatro osciladores multimotor independientes (24 en total), incluidos Drum Synth, Percussion, Metallic y Transient. Síntesis granular integrada en SOUND con ventana y estéreo independientes. SMART SOUND adapta motores y parámetros a 241 estilos en 21 familias, al sample y a la función de la pista, respetando los bloqueos. Editor de cuatro pestañas, gráficas ADSR proporcionadas, respuesta frecuencial del filtro, arrastre continuo de faders y ayudas en español, inglés y francés.
+- **FR :** Six pistes à quatre oscillateurs multimoteurs indépendants (24 au total), dont Drum Synth, Percussion, Metallic et Transient. Synthèse granulaire intégrée à SOUND avec fenêtre et stéréo indépendantes. SMART SOUND adapte les moteurs et leurs paramètres à 241 styles répartis en 21 familles, à l'analyse du sample et au rôle de la piste, en respectant les verrous. Éditeur à quatre onglets, enveloppes ADSR proportionnées, réponse fréquentielle du filtre, déplacement continu des faders et aide en français, anglais et espagnol.
+
+Validated from Preview 5. Previous official releases remain available; development previews are preserved in Git history.
 
 ## New in 2.0 / Novedades de 2.0 / Nouveautés de la 2.0
 
@@ -55,7 +63,7 @@
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 2.0 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 3.0 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

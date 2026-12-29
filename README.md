@@ -1,12 +1,18 @@
 # TAMABOT MUTATION
 
-**Latest official version: 3.1 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
+**Latest official version: 3.2 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
 
-**EN:** 3.1 is the current official release. **ES:** 3.1 es la versión oficial actual. **FR :** 3.1 est la version officielle actuelle.
+**EN:** 3.2 is the current official release. **ES:** 3.2 es la versión oficial actual. **FR :** 3.2 est la version officielle actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 3.1 HTML**](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 3.2 HTML**](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 3.2 / Novedades de 3.2 / Nouveautés de la 3.2
+
+- **EN:** Fullscreen toggle with Safari home-screen fallback.
+- **ES:** Botón de pantalla completa con alternativa de pantalla de inicio en Safari.
+- **FR :** Bouton plein écran avec alternative via l’écran d’accueil de Safari.
 
 ## New in 3.1 / Novedades de 3.1 / Nouveautés de la 3.1
 

@@ -1,12 +1,24 @@
 # TAMABOT MUTATION
 
-**Latest official version: 3.2 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
+**Latest official version: 3.3 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
 
-**EN:** 3.2 is the current official release. **ES:** 3.2 es la versión oficial actual. **FR :** 3.2 est la version officielle actuelle.
+**EN:** 3.3 is the current official release. **ES:** 3.3 es la versión oficial actual. **FR :** 3.3 est la version officielle actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 3.2 HTML**](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 3.3 HTML**](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 3.3 / Novedades de 3.3 / Nouveautés de la 3.3
+
+- **EN:** Quick project export and unsaved-change indicator; safer sample and project imports, with previous-project recovery on late failures; a compact header, improved touch targets and delayed contextual help; reduced idle playhead refresh and trilingual onboarding and documentation. No new synthesis parameters or audio-engine changes.
+- **ES:** Exportación rápida y aviso de cambios sin guardar; importación más segura de muestras y proyectos, con recuperación del proyecto anterior ante fallos tardíos; cabecera compacta, controles táctiles mejorados y ayudas contextuales con retardo; reducción de actualizaciones visuales en reposo y bienvenida y manual trilingües. Sin nuevos parámetros de síntesis ni cambios en el motor de audio.
+- **FR :** Export rapide et indicateur de modifications non enregistrées ; importation plus sûre des samples et projets, avec récupération du projet précédent en cas d’erreur tardive ; en-tête compact, commandes tactiles améliorées et aide contextuelle temporisée ; rafraîchissement visuel réduit à l’arrêt et accueil et manuel trilingues. Aucun nouveau paramètre de synthèse ni changement du moteur audio.
+
+## New in 3.2.1 / Novedades de 3.2.1 / Nouveautés de la 3.2.1
+
+- **EN:** More compatible audio file selection and clearer sample decoding errors.
+- **ES:** Selector de archivos de audio más compatible y errores de decodificación más claros.
+- **FR :** Sélection des fichiers audio plus compatible et erreurs de décodage plus claires.
 
 ## New in 3.2 / Novedades de 3.2 / Nouveautés de la 3.2
 

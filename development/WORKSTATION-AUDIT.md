@@ -1,0 +1,20 @@
+# Workstation 4.8.0 — audit checkpoint
+
+Status: development candidate; official 3.3 unchanged. Do not promote until release gates pass.
+
+## Automated verification
+
+- Exact official source prefix preserved (byte-for-byte). Runtime inventory: 1,225 source controls across six tracks and global settings, versus 1,096 entries in the older inventory.
+- Run 52759000784: Chromium, Firefox, WebKit all report 1,225/1,225 exposed, no duplicate IDs within one visible workspace, no input type/range mismatches, no horizontal overflow in 1180×820 and 820×1180, vertical scroll available, independent pitch binding, library open/close, no page JS errors. Chromium and WebKit audio starts and produces non-silent peaks.
+- Run 52759412214 (HTTP): Chromium passes; Firefox reproduces suspended AudioContext in the candidate, official 3.3, and an isolated user-activated Web Audio test. Thus no evidence of a candidate-specific Firefox regression; physical browser audio still unverified. WebKit hit delayed optional MIDI dialog before audit; earlier WebKit run passed. Updated test waits for this dialog.
+- A final contrast CSS adjustment brightens select values/options. This needs the next run to confirm.
+
+## Remaining release gates
+
+- Complete translation of all UI labels/options and embedded documentation in EN/ES/FR, not just common labels and contextual help.
+- Audit custom/id-less controls and complete transition of compatibility panel interactions; test each control's actual audio/state behavior (coverage is not a functional proof).
+- Test real Safari/iPad touch, file import/export, MIDI devices, long sessions and Firefox audio outside CI. Confirm filter response, envelope drags and sequencer editing on touch hardware.
+- Visually review each tab at target sizes and resolve all legibility/ergonomics issues.
+- Keep official index unchanged until release explicitly approved. Candidate and tests in workstation-rc-audit.
+
+Runs: https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759000784 and https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759412214.

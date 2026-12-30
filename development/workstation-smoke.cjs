@@ -16,7 +16,7 @@ const http=require('node:http');
  await page.waitForFunction(()=>!!window.mutationWorkstationAudit);
  await page.waitForTimeout(1000);
  const start=page.locator('#mutationWelcome[open] button').first();if(await start.isVisible())await start.click();
- const midi=page.locator('#midiStartup153 button').last();if(await midi.isVisible())await midi.click();
+ const midi=page.locator('#midiStartup153[open] button').last();try{await midi.waitFor({state:'visible',timeout:3000});await midi.click()}catch{}
  await page.locator('#m420 button[data-param="demo"]').first().click(); await page.waitForTimeout(1200);
  const report=await page.evaluate(()=>{
  const a=window.mutationWorkstationAudit, sources=a.sources(), covered=new Set();

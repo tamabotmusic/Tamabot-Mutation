@@ -41,6 +41,24 @@ const http=require('node:http');
  field.value=initial;field.dispatchEvent(new Event('input',{bubbles:true}));field.dispatchEvent(new Event('change',{bubbles:true}));
  return {ok};
  });
+ const oscillatorReport=[];
+ for(const t of [0,1,2,3,4,5]){
+  await page.evaluate(t=>{const a=window.mutationWorkstationAudit;a.selectTrack(t);a.selectTab('Tone')},t);
+  const panel=page.locator('#m420 #mutationPanel200 .u300');
+  await panel.waitFor({state:'visible',timeout:6000});
+  assert.equal(await panel.locator('.u300card').count(),4,'Four oscillators absent on track '+t);
+  const mode=panel.locator('.u300card select').nth(1);
+  const original=await mode.inputValue();
+  const next=original==='granular'?'wavetable':'granular';
+  await mode.selectOption(next);
+  await page.waitForFunction(({t,next})=>window.mutation200.getConfig().tracks[t].u300.osc[1].mode===next,{t,next});
+  await panel.locator('.u300editor .u300params input').first().waitFor({state:'visible',timeout:5000});
+  await panel.locator('.u300card select').nth(1).selectOption(original);
+  oscillatorReport.push({t,cards:4,modeChanged:next,engineParams:true});
+ }
+ console.log('OSCILLATORS '+name+' '+JSON.stringify(oscillatorReport));
+ await page.evaluate(()=>{const a=window.mutationWorkstationAudit;a.selectTrack(1);a.selectTab('Tone')});
+ assert.equal(await page.locator('#m420 #play').count(),1,'Native trusted transport absent');
  const region=page.getByRole('button',{name:'Library / Regions',exact:true});await region.click();await page.waitForSelector('#m420 #sampleEditor106',{timeout:5000});
  await page.getByRole('button',{name:'Close library',exact:true}).click();
  await page.locator('#m420 .lane button').first().click();
@@ -63,10 +81,10 @@ const http=require('node:http');
  }
  let diagnostic=null;if(name==='firefox'&&!audio.playing){const check=await browser.newPage();await check.goto(url+'/gesture-check.html');await check.locator('#go').click();await check.waitForTimeout(1000);diagnostic=await check.evaluate(()=>({activation:window.gesture,state:window.checkCtx?.state,resumed:window.resumed,error:window.gestureError}));await check.close();const ref=await browser.newPage({viewport:{width:1180,height:820}});await ref.goto(url+'/index.html');const first=ref.locator('#mutationWelcome[open] button').first();if(await first.isVisible())await first.click();const midiRef=ref.locator('#midiStartup153 button').last();if(await midiRef.isVisible())await midiRef.click();await ref.locator('#retro57 #global135').click();const refDemo=ref.locator('#retro57 [data-source=demo] button,#retro57 button[data-source=demo]').first();if(await refDemo.isVisible()){await refDemo.click();await ref.waitForTimeout(1000);await ref.locator('#retro57 #rhead button[data-source=play]').click();await ref.waitForTimeout(1200);diagnostic.baseline=await ref.evaluate(()=>({state:ac?.state,playing:!!timer}))}await ref.close()}
  await page.locator('#m420 button[data-param="stop"]').first().click();
- reports.push({name,report,audio,binding,errors,diagnostic,recovery});
- console.log(name,JSON.stringify({report,audio,binding,errors,diagnostic,recovery}));
+ reports.push({name,report,audio,binding,errors,diagnostic,recovery,oscillatorReport});
+ console.log(name,JSON.stringify({report,audio,binding,errors,diagnostic,recovery,oscillatorReport}));
  }catch(e){reports.push({name,error:String(e)});console.error(name,e)}finally{await browser.close()}
  }
  fs.writeFileSync('workstation-audit.json',JSON.stringify(reports,null,2));
- assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.recovery?.resumed.playing&&x.recovery?.restarted&&x.binding.ok&&x.report.missing.length===0&&x.report.duplicates.length===0&&x.report.typeMismatches.length===0&&!x.report.portraitOverflow),'Workstation release gates not met; consult audit report');
+ assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.recovery?.resumed.playing&&x.recovery?.restarted&&x.oscillatorReport?.length===6&&x.binding.ok&&x.report.missing.length===0&&x.report.duplicates.length===0&&x.report.typeMismatches.length===0&&!x.report.portraitOverflow),'Workstation release gates not met; consult audit report');
 })().catch(e=>{console.error(e);process.exitCode=1});

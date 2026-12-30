@@ -1,8 +1,9 @@
 const { chromium, firefox, webkit } = require('playwright');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {pathToFileURL}=require('node:url');
+const http=require('node:http');
 (async()=>{
+ const server=http.createServer((req,res)=>{const file=req.url==='/gesture-check.html'?null:req.url==='/index.html'?'index.html':'workstation-preview.html';res.setHeader('Content-Type','text/html; charset=utf-8');if(file)res.end(fs.readFileSync(file));else res.end('<button id="go">Go</button><script>go.onclick=()=>{window.gesture=!!navigator.userActivation?.isActive;window.checkCtx=new AudioContext();checkCtx.resume().then(()=>window.resumed=true).catch(e=>window.gestureError=String(e))}</script>')});await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port;server.unref();
  const baseline=fs.readFileSync('index.html','utf8'),candidate=fs.readFileSync('workstation-preview.html','utf8');
  assert(candidate.startsWith(baseline),'Official engine bytes changed');
  const reports=[];
@@ -11,7 +12,7 @@ const {pathToFileURL}=require('node:url');
  try {
  const page=await browser.newPage({viewport:{width:1180,height:820},hasTouch:true});
  const errors=[];page.setDefaultTimeout(12000);page.on('pageerror',e=>errors.push(String(e)));
- await page.goto(pathToFileURL(process.cwd()+'/workstation-preview.html').href);
+ await page.goto(url+'/workstation-preview.html');
  await page.waitForFunction(()=>!!window.mutationWorkstationAudit);
  await page.waitForTimeout(1000);
  const start=page.locator('#mutationWelcome[open] button').first();if(await start.isVisible())await start.click();
@@ -46,9 +47,10 @@ const {pathToFileURL}=require('node:url');
  const play=page.locator('#m420 button[data-param="play"]').first();
  await play.click({timeout:8000}); try{await page.waitForFunction(()=>typeof ac!=='undefined'&&ac?.state==='running'&&typeof timer!=='undefined'&&!!timer,{},{timeout:5000})}catch{} await page.waitForTimeout(500);
  const audio=await page.evaluate(()=>({state:typeof ac==='undefined'?null:ac?.state,playing:typeof timer==='undefined'?null:!!timer,peak:document.getElementById('peak340')?.value}));
+ let diagnostic=null;if(name==='firefox'&&!audio.playing){const check=await browser.newPage();await check.goto(url+'/gesture-check.html');await check.locator('#go').click();await check.waitForTimeout(1000);diagnostic=await check.evaluate(()=>({activation:window.gesture,state:window.checkCtx?.state,resumed:window.resumed,error:window.gestureError}));await check.close();const ref=await browser.newPage({viewport:{width:1180,height:820}});await ref.goto(url+'/index.html');const first=ref.locator('#mutationWelcome[open] button').first();if(await first.isVisible())await first.click();const midiRef=ref.locator('#midiStartup153 button').last();if(await midiRef.isVisible())await midiRef.click();await ref.locator('#retro57 #global135').click();const refDemo=ref.locator('#retro57 [data-source=demo] button,#retro57 button[data-source=demo]').first();if(await refDemo.isVisible()){await refDemo.click();await ref.waitForTimeout(1000);await ref.locator('#retro57 #rhead button[data-source=play]').click();await ref.waitForTimeout(1200);diagnostic.baseline=await ref.evaluate(()=>({state:ac?.state,playing:!!timer}))}await ref.close()}
  await page.locator('#m420 button[data-param="stop"]').first().click();
- reports.push({name,report,audio,binding,errors});
- console.log(name,JSON.stringify({report,audio,binding,errors}));
+ reports.push({name,report,audio,binding,errors,diagnostic});
+ console.log(name,JSON.stringify({report,audio,binding,errors,diagnostic}));
  }catch(e){reports.push({name,error:String(e)});console.error(name,e)}finally{await browser.close()}
  }
  fs.writeFileSync('workstation-audit.json',JSON.stringify(reports,null,2));

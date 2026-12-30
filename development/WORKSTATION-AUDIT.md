@@ -21,3 +21,9 @@ Runs: https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759000784 
 
 ## Final checkpoint run (52759835087)
 After the contrast correction and MIDI dialog wait, all three browsers again expose 1,225/1,225 controls, no duplicates or input mismatches, no viewport overflow, no script errors, and independent pitch binding. HTTP audio passes Chromium and WebKit; Firefox remains suspended in candidate, 3.3 and isolated Web Audio. Release gate intentionally remains failed. https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759835087
+
+## 4.8.1 — audio recovery and separate preview
+- Restored the original 3.3 synchronous transport forwarding, removed duplicate resume attempts, added retry notice and existing-context recovery after interruption.
+- CI virtual PulseAudio sink resolved Firefox headless audio suspension. Final run 52764636656: Chromium, Firefox and WebKit pass initial playback (non-silent output), simulated AudioContext suspension/recovery, STOP/PLAY restart, 1,225/1,225 source controls, zero duplicate IDs or control mismatches, independent pitch binding, no viewport overflow and no page errors. WebKit initial PLAY tested using touch; recovery and restart tested via click, not physical iPad. Previous synthetic second touch timed out. Physical device validation and remaining broader release gates are pending.
+- Published separate preview https://tamabotmusic.github.io/Tamabot-Mutation/workstation-4.8.1.html ; GitHub Pages deployment 52764694062 successful; official 3.3 unchanged.
+- Test report: https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52764636656

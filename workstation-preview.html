@@ -13061,7 +13061,7 @@ const essential=mk('button'), all=mk('button');for(const b of [essential,all,cle
 essential.dataset.help106='uxEssential';all.dataset.help106='uxAll';search.dataset.help106='uxSearch';jump.dataset.help106='uxJump';clear.dataset.help106='uxClear';
 search.type='search';search.autocomplete='off';search.spellcheck=false;count.setAttribute('role','status');count.setAttribute('aria-live','polite');empty.setAttribute('role','status');
 modes.append(essential,all);bar.append(scope,modes,search,clear,jump,count);
-let mode='all',query='',focused=null,context='',modules=[],pending=false,previousOptions='';
+let mode='essential',query='',focused=null,context='',modules=[],pending=false,previousOptions='';
 try{if(localStorage.getItem('mutationUX173')==='all')mode='all'}catch{}
 const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const key=m=>m.dataset.block128||m.id||normalize(m.querySelector('h3')?.textContent);
@@ -13106,13 +13106,13 @@ function localize(){
 function apply(){
  const page=work.dataset.page||'';
  const q=normalize(query), terms=q.split(/\s+/).filter(Boolean);
- modes.hidden=true;
+ modes.hidden=!modules.some(m=>secondary(page,key(m)));
  let n=0,hiddenAdvanced=0;
  const linked=new Set(['assign','memory','locks']);
  const needTrackSelector=page==='LIBRARY'&&(q?modules.some(m=>linked.has(key(m))&&terms.every(t=>searchable(m).includes(t))):focused!==null&&modules[focused]&&linked.has(key(modules[focused])));
  for(const [i,m] of modules.entries()){
   const k=key(m),adv=secondary(page,k),haystack=q?searchable(m):'',matches=!q||terms.every(t=>haystack.includes(t));
-  let show=(q?matches:focused!==null?i===focused:true)||(needTrackSelector&&k==='edit');
+  let show=(q?matches:focused!==null?i===focused:mode==='all'||!adv)||(needTrackSelector&&k==='edit');
   m.classList.toggle('ux173hidden',!show);m.classList.toggle('ux173advanced',adv);
   if(show)n++;else if(adv&&!q&&focused===null)hiddenAdvanced++;
  }
@@ -14643,46 +14643,19 @@ function safeScene330(s){
 }
 
 </script>
-<style id="workstation400">
-#retro57#retro57{--bg:#181613;--panel:#28231e;--edge:#514538;--ink:#f2e6d3;--accent:#e4b477;background:#181613!important;color:#f2e6d3!important;font-family:system-ui,sans-serif}
-body:has(#retro57){background:#181613!important}
-#retro57#retro57 :is(#rhead,#rnav,#rwork,#rseq,#rmix){background:#28231e!important;border-color:#514538!important;border-radius:12px!important}
-#retro57#retro57 button,#retro57#retro57 select{border-radius:8px!important;min-height:36px;color:#f2e6d3}
-#retro57#retro57 #rnav button{min-height:44px!important;font-weight:700;letter-spacing:.04em}
-#retro57#retro57 #rnav button[aria-selected=true],#retro57#retro57 #rnav button.active{background:#e4b477!important;color:#211a13!important}
-#retro57#retro57 #rwork input[type=range]{accent-color:#e4b477;min-height:26px}
-#retro57#retro57 #rseq{border:1px solid #806344!important}
-#retro57#retro57 #rmix{border:1px solid #514538!important}
-@media(pointer:coarse){#retro57#retro57 #rwork button,#retro57#retro57 #rwork select{min-height:44px!important}}
-</style>
-<script>document.title='TAMABOT MUTATION 4.0 — Workstation preview';</script>
-
-<style id="workstation401">
-#retro57#retro57{--studio-bg:#181613;--studio-panel:#28231e;--studio-surface:#332c24;--studio-line:#514538;--studio-text:#f2e6d3;--studio-muted:#c1b19b;gap:6px!important}
-#retro57#retro57 #rside button{background:#28231e!important;border-radius:8px!important;min-height:48px!important}
-#retro57#retro57 #rside button.active,#retro57#retro57 #rside button[aria-pressed=true]{background:color-mix(in srgb,var(--c,#e4b477) 22%,#28231e)!important}
-#retro57#retro57 #rbody #rwork .rmodule{background:#332c24!important;border-color:#514538!important;border-radius:10px!important}
-#retro57#retro57 #rbody #rwork>#ux173bar{background:#332c24!important;border-color:#514538!important}
-#retro57#retro57 #rseq{padding:10px!important}
-#retro57#retro57 #rseq #rsteps button{min-height:32px!important}
-@media(min-width:1051px){
-#retro57#retro57{grid-template-columns:clamp(150px,15vw,220px) minmax(0,1fr)!important;grid-template-rows:auto auto minmax(0,1fr) auto auto!important;grid-template-areas:"head head" "tracks nav" "tracks rack" "seq seq" "mix mix"!important}
-#retro57#retro57 #rside{grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:min-content!important;align-content:start!important;overflow-y:auto!important;overflow-x:hidden!important;padding:8px!important;background:#28231e!important;border-radius:12px!important}
-#retro57#retro57 #rwork{padding:12px!important}
-}
-@media(max-width:1050px){#retro57#retro57 #rside{grid-template-columns:repeat(7,minmax(112px,1fr))!important;overflow-x:auto!important}}
-@media(pointer:coarse){#retro57#retro57 #rseq #rsteps button{min-height:36px!important}}
-</style>
-
-<style id="workstation402">
-#retro57#retro57 #ux173bar .ux173modes{display:none!important}
-#retro57#retro57 #rnav{gap:4px!important;flex-wrap:wrap!important}
-#retro57#retro57 #rnav button{flex:1 1 auto!important;min-width:72px!important;border-radius:6px!important}
-#retro57#retro57 #rnav button[aria-selected=true]{background:#e4b477!important;color:#211a13!important;border-color:#e4b477!important}
-#retro57#retro57 #rbody #rwork>.rmodule>h3{font-size:13px!important;letter-spacing:.045em!important;color:#e4b477!important}
-#retro57#retro57 #rbody #rwork .rfield>span{font-size:12px!important;line-height:1.35!important}
-#retro57#retro57 #rbody #rwork>#ux173bar{position:sticky!important;top:0!important;z-index:16!important}
-#retro57#retro57 #ux173bar :is(input,select,button){min-height:36px!important}
-#retro57#retro57 #rwork .graph303{background:#211c17!important;border-color:#514538!important}
-@media(min-width:1051px){#retro57#retro57.studioFocusOn{grid-template-rows:auto auto minmax(0,1fr)!important;grid-template-areas:"head head" "tracks nav" "tracks rack"!important}}
-</style>
+<style id="console410">
+#retro57#retro57#retro57{display:block!important;background:#d9d3c4!important;color:#242821!important;padding:12px!important;height:auto!important;min-height:100vh;--studio-bg:#d9d3c4;--studio-panel:#30362f;--studio-surface:#41483d;--studio-line:#69705f;--studio-text:#f6efd9;--studio-muted:#c6c8b3}
+#retro57#retro57#retro57 #rhead{position:relative!important;top:auto!important;background:#242a24!important;color:#f5efd9!important;border-radius:4px!important;padding:12px!important}
+#console410bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 0 10px;color:#242821}#console410bar strong{font-size:24px;letter-spacing:-1px;margin-right:auto}#console410bar button{background:#bcb9a9!important;color:#252a23!important;border:1px solid #9a9e8d!important;border-radius:3px!important;padding:12px 18px!important;min-height:46px;font-weight:800;letter-spacing:1px}#console410bar button[aria-pressed=true]{background:#343e32!important;color:#e8f3c7!important}
+#console410deck{display:grid;grid-template-columns: minmax(0,1fr);gap:10px}#retro57#retro57#retro57 #rside{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;position:relative!important;background:#b9b8a8!important;padding:8px!important;gap:6px!important;border-radius:4px!important}
+#retro57#retro57#retro57 #rside button{flex:1 1 95px!important;min-height:64px!important;border-radius:4px!important;background:#353d32!important;color:#f5efd9!important;border:2px solid transparent!important}
+#retro57#retro57#retro57 #rside button:is(.active,.sel,[aria-pressed=true]){border-color:#e3ba63!important;background:#505b40!important}
+#retro57#retro57#retro57 :is(#rwork,#rseq,#rmix,#rnav){position:relative!important;top:auto!important;max-height:none!important;background:#30362f!important;color:#f5efd9!important;border-radius:4px!important;padding:12px!important;box-shadow:none!important}
+#retro57#retro57#retro57 #rwork .rmodule{background:#41483d!important;border:1px solid #777e68!important;border-radius:3px!important}
+#retro57#retro57#retro57 #rwork .rdial{width:54px!important;height:54px!important;touch-action:none}
+#retro57#retro57#retro57 #rwork .rmodule>h3{color:#f4d28b!important;font-size:13px!important;letter-spacing:.12em!important}
+#retro57#retro57#retro57 #rnav button{min-height:46px!important;border-radius:3px!important}
+#retro57#retro57#retro57[data-console-view=arrange] :is(#rnav,#rwork,#rmix),#retro57#retro57#retro57[data-console-view=edit] :is(#rseq,#rmix),#retro57#retro57#retro57[data-console-view=mix] :is(#rnav,#rwork,#rseq){display:none!important}
+#retro57#retro57#retro57 #rseq{min-height:240px}#retro57#retro57#retro57 #rseq button{min-height:36px!important}
+@media(min-width:1000px){#retro57#retro57#retro57[data-console-view=edit] #console410deck{grid-template-columns:190px minmax(0,1fr)}#retro57#retro57#retro57[data-console-view=edit] #rside{grid-row:span 2;flex-direction:column!important}#retro57#retro57#retro57[data-console-view=edit] #rside button{flex:0 0 60px!important}}
+</style><script id="console410js">(()=>{const root=document.getElementById('retro57');if(!root)return;const get=id=>document.getElementById(id);const bar=document.createElement('div');bar.id='console410bar';const title=document.createElement('strong');title.textContent='MUTATION / CONSOLE 4';bar.append(title);const deck=document.createElement('div');deck.id='console410deck';root.append(bar,deck);for(const id of ['rside','rnav','rwork','rseq','rmix']){const el=get(id);if(el)deck.append(el)}const views=[['arrange',['ARRANGE','ARRANGEMENT','ARRANGEMENT']],['edit',['SOUND','SONIDO','SON']],['mix',['MIX','MEZCLA','MIXAGE']]];const buttons=[];function show(v){root.dataset.consoleView=v;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)))}for(const [v,labels] of views){const b=document.createElement('button');b.type='button';b.dataset.view=v;b.textContent=labels[Number(window.mutationLanguage)||0]||labels[0];b.onclick=()=>show(v);bar.append(b);buttons.push(b)}window.addEventListener('mutationlanguage',()=>buttons.forEach((b,i)=>b.textContent=views[i][1][Number(window.mutationLanguage)||0]||views[i][1][0]));show('arrange');document.title='TAMABOT MUTATION 4 — Console prototype';})();</script>

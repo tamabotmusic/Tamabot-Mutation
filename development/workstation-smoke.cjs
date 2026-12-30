@@ -10,10 +10,12 @@ const {pathToFileURL}=require('node:url');
  const browser=await engine.launch({headless:true});
  try {
  const page=await browser.newPage({viewport:{width:1180,height:820},hasTouch:true});
- const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+ const errors=[];page.setDefaultTimeout(12000);page.on('pageerror',e=>errors.push(String(e)));
  await page.goto(pathToFileURL(process.cwd()+'/workstation-preview.html').href);
  await page.waitForFunction(()=>!!window.mutationWorkstationAudit);
  await page.waitForTimeout(1000);
+ const start=page.locator('#mutationWelcome[open] button').first();if(await start.isVisible())await start.click();
+ await page.locator('#m420 button[data-param="demo"]').first().click(); await page.waitForTimeout(1200);
  const report=await page.evaluate(()=>{
  const a=window.mutationWorkstationAudit, sources=a.sources(), covered=new Set();
  const root=document.querySelector('#m420');
@@ -22,17 +24,31 @@ const {pathToFileURL}=require('node:url');
  a.selectTrack(1);a.selectTab('Tone');
  return {total:sources.length,covered:sources.filter(x=>covered.has(x.id)).length,missing:sources.filter(x=>!covered.has(x.id)),duplicates,scroll:root.scrollHeight>root.clientHeight,overflow:root.scrollWidth>root.clientWidth+2};
  });
+ console.log('AUDIT '+name+' '+JSON.stringify(report));
  await page.screenshot({path:'workstation-'+name+'.png'});
- const demo=page.locator('#m420 button[data-param="demo"]').first();
- await demo.click(); await page.waitForTimeout(1200);
+ const binding=await page.evaluate(()=>{
+ const a=window.mutationWorkstationAudit;a.selectTrack(1);a.selectTab('Tone');
+ const target=document.getElementById('pitch1'),other=document.getElementById('pitch2');
+ const field=document.querySelector('#m420 [data-param="pitch1"] input');
+ if(!target||!other||!field)return {ok:false,reason:'pitch binding missing'};
+ const initial=target.value,otherInitial=other.value;
+ const value=Number(initial)===Number(target.max)?target.min:target.max;
+ field.value=value;field.dispatchEvent(new Event('input',{bubbles:true}));field.dispatchEvent(new Event('change',{bubbles:true}));
+ const ok=target.value===String(value)&&other.value===otherInitial;
+ field.value=initial;field.dispatchEvent(new Event('input',{bubbles:true}));field.dispatchEvent(new Event('change',{bubbles:true}));
+ return {ok};
+ });
+ const region=page.getByRole('button',{name:'Library / Regions',exact:true});await region.click();await page.waitForSelector('#m420 #sampleEditor106',{timeout:5000});
+ await page.getByRole('button',{name:'Close library',exact:true}).click();
+ await page.locator('#m420 .lane button').first().click();
  const play=page.locator('#m420 button[data-param="play"]').first();
  await play.click({timeout:8000}); await page.waitForTimeout(700);
- const audio=await page.evaluate(()=>({state:typeof ac==='undefined'?null:ac?.state,playing:typeof timer==='undefined'?null:!!timer}));
+ const audio=await page.evaluate(()=>({state:typeof ac==='undefined'?null:ac?.state,playing:typeof timer==='undefined'?null:!!timer,peak:document.getElementById('peak340')?.value}));
  await page.locator('#m420 button[data-param="stop"]').first().click();
- reports.push({name,report,audio,errors});
- console.log(name,JSON.stringify({report,audio,errors}));
+ reports.push({name,report,audio,binding,errors});
+ console.log(name,JSON.stringify({report,audio,binding,errors}));
  }catch(e){reports.push({name,error:String(e)});console.error(name,e)}finally{await browser.close()}
  }
  fs.writeFileSync('workstation-audit.json',JSON.stringify(reports,null,2));
- assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.report.missing.length===0&&x.report.duplicates.length===0),'Workstation release gates not met; consult audit report');
+ assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.binding.ok&&x.report.missing.length===0&&x.report.duplicates.length===0),'Workstation release gates not met; consult audit report');
 })().catch(e=>{console.error(e);process.exitCode=1});

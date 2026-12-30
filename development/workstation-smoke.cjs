@@ -45,14 +45,27 @@ const http=require('node:http');
  await page.getByRole('button',{name:'Close library',exact:true}).click();
  await page.locator('#m420 .lane button').first().click();
  const play=page.locator('#m420 button[data-param="play"]').first();
- await play.click({timeout:8000}); try{await page.waitForFunction(()=>typeof ac!=='undefined'&&ac?.state==='running'&&typeof timer!=='undefined'&&!!timer,{},{timeout:5000})}catch{} await page.waitForTimeout(500);
+ if(name==='webkit')await play.tap({timeout:8000});else await play.click({timeout:8000}); try{await page.waitForFunction(()=>typeof ac!=='undefined'&&ac?.state==='running'&&typeof timer!=='undefined'&&!!timer,{},{timeout:5000})}catch{} await page.waitForTimeout(500);
  const audio=await page.evaluate(()=>({state:typeof ac==='undefined'?null:ac?.state,playing:typeof timer==='undefined'?null:!!timer,peak:document.getElementById('peak340')?.value}));
+ let recovery=null;
+ if(audio.playing&&audio.state==='running'){
+  await page.evaluate(()=>ac.suspend());
+  await page.waitForFunction(()=>!document.querySelector('#m420 .m487audioNotice').hidden);
+  if(name==='webkit')await play.tap();else await play.click();
+  await page.waitForFunction(()=>ac.state==='running'&&!!timer,{}, {timeout:5000});
+  const resumed=await page.evaluate(()=>({state:ac.state,playing:!!timer}));
+  await page.locator('#m420 button[data-param="stop"]').first().click();
+  await page.waitForFunction(()=>!timer);
+  if(name==='webkit')await play.tap();else await play.click();
+  await page.waitForFunction(()=>ac.state==='running'&&!!timer,{}, {timeout:5000});
+  recovery={resumed, restarted:await page.evaluate(()=>!!timer)};
+ }
  let diagnostic=null;if(name==='firefox'&&!audio.playing){const check=await browser.newPage();await check.goto(url+'/gesture-check.html');await check.locator('#go').click();await check.waitForTimeout(1000);diagnostic=await check.evaluate(()=>({activation:window.gesture,state:window.checkCtx?.state,resumed:window.resumed,error:window.gestureError}));await check.close();const ref=await browser.newPage({viewport:{width:1180,height:820}});await ref.goto(url+'/index.html');const first=ref.locator('#mutationWelcome[open] button').first();if(await first.isVisible())await first.click();const midiRef=ref.locator('#midiStartup153 button').last();if(await midiRef.isVisible())await midiRef.click();await ref.locator('#retro57 #global135').click();const refDemo=ref.locator('#retro57 [data-source=demo] button,#retro57 button[data-source=demo]').first();if(await refDemo.isVisible()){await refDemo.click();await ref.waitForTimeout(1000);await ref.locator('#retro57 #rhead button[data-source=play]').click();await ref.waitForTimeout(1200);diagnostic.baseline=await ref.evaluate(()=>({state:ac?.state,playing:!!timer}))}await ref.close()}
  await page.locator('#m420 button[data-param="stop"]').first().click();
- reports.push({name,report,audio,binding,errors,diagnostic});
- console.log(name,JSON.stringify({report,audio,binding,errors,diagnostic}));
+ reports.push({name,report,audio,binding,errors,diagnostic,recovery});
+ console.log(name,JSON.stringify({report,audio,binding,errors,diagnostic,recovery}));
  }catch(e){reports.push({name,error:String(e)});console.error(name,e)}finally{await browser.close()}
  }
  fs.writeFileSync('workstation-audit.json',JSON.stringify(reports,null,2));
- assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.binding.ok&&x.report.missing.length===0&&x.report.duplicates.length===0&&x.report.typeMismatches.length===0&&!x.report.portraitOverflow),'Workstation release gates not met; consult audit report');
+ assert(reports.every(x=>!x.error&&!x.errors.length&&!x.report.overflow&&x.report.scroll&&x.audio.state==='running'&&x.audio.playing&&x.recovery?.resumed.playing&&x.recovery?.restarted&&x.binding.ok&&x.report.missing.length===0&&x.report.duplicates.length===0&&x.report.typeMismatches.length===0&&!x.report.portraitOverflow),'Workstation release gates not met; consult audit report');
 })().catch(e=>{console.error(e);process.exitCode=1});

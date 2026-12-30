@@ -16,6 +16,13 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.58.2
       - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Configure virtual audio output
+        run: |
+          sudo apt-get install -y pulseaudio
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=workstation_test
+          pactl set-default-sink workstation_test
+          pactl info
       - run: node development/workstation-smoke.cjs
       - uses: actions/upload-artifact@v4
         if: always()

@@ -1,4 +1,4 @@
-# TAMABOT MUTATION — Workstation 4.8 (audit candidate)
+# TAMABOT MUTATION — Workstation 4.8.1 (audit candidate)
 
 **Not an official release.** The 3.3 reference remains unchanged. This guide describes the candidate interface; verification results are tracked separately.
 
@@ -31,3 +31,9 @@
 6. **Global / Master** donne accès aux réglages de sortie, compression, performance musicale, MIDI et autres réglages globaux. Le mixeur reste accessible.
 7. **Manual** ouvre la documentation de référence ; **Help** apporte une aide contextuelle. Le sélecteur de langue s'applique à la documentation. La traduction complète de l'interface reste à réaliser.
 8. Enregistrez le projet avant de fermer. L'interface 3.3 reste une solution de compatibilité temporaire.
+
+## 4.8.1 — audio recovery / recuperación de audio / reprise audio
+
+- **EN:** If Safari or another browser pauses the audio after switching apps, return to the instrument and tap PLAY. The transport resumes the existing audio context; it does not reload your sample. If a new start is still blocked, the status message asks you to tap PLAY again. STOP cancels pending start requests.
+- **ES:** Si Safari u otro navegador suspende el audio al cambiar de aplicación, vuelve al instrumento y toca PLAY. El transporte reanuda el contexto de audio existente sin recargar la muestra. Si el arranque sigue bloqueado, el aviso indica que vuelvas a tocar PLAY. STOP cancela las solicitudes de arranque pendientes.
+- **FR:** Si Safari ou un autre navigateur suspend le son après un changement d’application, revenez à l’instrument et touchez PLAY. Le transport reprend le contexte audio existant sans recharger l’échantillon. Si le démarrage reste bloqué, le message invite à toucher PLAY à nouveau. STOP annule les demandes de démarrage en attente.

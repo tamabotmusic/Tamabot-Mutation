@@ -47,16 +47,17 @@ const http=require('node:http');
  const play=page.locator('#m420 button[data-param="play"]').first();
  if(name==='webkit')await play.tap({timeout:8000});else await play.click({timeout:8000}); try{await page.waitForFunction(()=>typeof ac!=='undefined'&&ac?.state==='running'&&typeof timer!=='undefined'&&!!timer,{},{timeout:5000})}catch{} await page.waitForTimeout(500);
  const audio=await page.evaluate(()=>({state:typeof ac==='undefined'?null:ac?.state,playing:typeof timer==='undefined'?null:!!timer,peak:document.getElementById('peak340')?.value}));
+ console.log('AUDIO '+name+' '+JSON.stringify(audio));
  let recovery=null;
  if(audio.playing&&audio.state==='running'){
   await page.evaluate(()=>ac.suspend());
-  await page.waitForFunction(()=>!document.querySelector('#m420 .m487audioNotice').hidden);
-  if(name==='webkit')await play.tap();else await play.click();
+  await page.waitForFunction(()=>!document.querySelector('#m420 .m487audioNotice').hidden&&!document.querySelector('#m420 button[data-param=play]').disabled);
+  await play.click();
   await page.waitForFunction(()=>ac.state==='running'&&!!timer,{}, {timeout:5000});
   const resumed=await page.evaluate(()=>({state:ac.state,playing:!!timer}));
   await page.locator('#m420 button[data-param="stop"]').first().click();
   await page.waitForFunction(()=>!timer);
-  if(name==='webkit')await play.tap();else await play.click();
+  await play.click();
   await page.waitForFunction(()=>ac.state==='running'&&!!timer,{}, {timeout:5000});
   recovery={resumed, restarted:await page.evaluate(()=>!!timer)};
  }

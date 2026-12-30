@@ -24,3 +24,4 @@ jobs:
           path: |
             workstation-audit.json
             workstation-*.png
+            workstation-*-coverage.json

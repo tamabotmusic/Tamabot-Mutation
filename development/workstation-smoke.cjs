@@ -15,16 +15,17 @@ const {pathToFileURL}=require('node:url');
  await page.waitForFunction(()=>!!window.mutationWorkstationAudit);
  await page.waitForTimeout(1000);
  const start=page.locator('#mutationWelcome[open] button').first();if(await start.isVisible())await start.click();
+ const midi=page.locator('#midiStartup153 button').last();if(await midi.isVisible())await midi.click();
  await page.locator('#m420 button[data-param="demo"]').first().click(); await page.waitForTimeout(1200);
  const report=await page.evaluate(()=>{
  const a=window.mutationWorkstationAudit, sources=a.sources(), covered=new Set();
  const root=document.querySelector('#m420');
  const duplicates=[];
- for(let t=0;t<6;t++){a.selectTrack(t);for(const tab of a.tabs){a.selectTab(tab);const ids=a.snapshot();for(const id of ids)covered.add(id);const count=new Map();for(const id of ids)count.set(id,(count.get(id)||0)+1);duplicates.push(...Array.from(count).filter(([,n])=>n>1).map(([id,n])=>({track:t,tab,id,n})));}}
+ for(let t=0;t<6;t++){a.selectTrack(t);for(const tab of a.tabs){a.selectTab(tab);window.refreshWorkstationSeq?.();const ids=a.snapshot();for(const id of ids)covered.add(id);const count=new Map();for(const id of ids)count.set(id,(count.get(id)||0)+1);duplicates.push(...Array.from(count).filter(([,n])=>n>1).map(([id,n])=>({track:t,tab,id,n})));}}
  a.selectTrack(1);a.selectTab('Tone');
  return {total:sources.length,covered:sources.filter(x=>covered.has(x.id)).length,missing:sources.filter(x=>!covered.has(x.id)),duplicates,scroll:root.scrollHeight>root.clientHeight,overflow:root.scrollWidth>root.clientWidth+2};
  });
- console.log('AUDIT '+name+' '+JSON.stringify(report));
+ console.log('AUDIT '+name+' '+JSON.stringify(report));fs.writeFileSync('workstation-'+name+'-coverage.json',JSON.stringify(report,null,2));
  await page.screenshot({path:'workstation-'+name+'.png'});
  const binding=await page.evaluate(()=>{
  const a=window.mutationWorkstationAudit;a.selectTrack(1);a.selectTab('Tone');

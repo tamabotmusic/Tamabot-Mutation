@@ -18,3 +18,6 @@ Status: development candidate; official 3.3 unchanged. Do not promote until rele
 - Keep official index unchanged until release explicitly approved. Candidate and tests in workstation-rc-audit.
 
 Runs: https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759000784 and https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759412214.
+
+## Final checkpoint run (52759835087)
+After the contrast correction and MIDI dialog wait, all three browsers again expose 1,225/1,225 controls, no duplicates or input mismatches, no viewport overflow, no script errors, and independent pitch binding. HTTP audio passes Chromium and WebKit; Firefox remains suspended in candidate, 3.3 and isolated Web Audio. Release gate intentionally remains failed. https://github.com/tamabotmusic/Tamabot-Mutation/actions/runs/52759835087

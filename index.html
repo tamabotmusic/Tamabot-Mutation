@@ -12257,6 +12257,53 @@ let contextDelay330;ui.addEventListener('pointerover',e=>{clearTimeout(contextDe
 ui.addEventListener('focusin',e=>{if(e.target.matches?.(':focus-visible'))showContext(e)});
 ui.addEventListener('pointerout',e=>{let n=e.target.closest?.('[data-source],.fx75toggle')||e.target.closest?.(controlSelector);if(n&&!n.contains(e.relatedTarget)){let tip=E('tip75');if(tip)tip.hidden=true}});
 ui.addEventListener('focusout',()=>{let tip=E('tip75');if(tip)tip.hidden=true});
+// Warm beta 14: contextual help for touch and pen, without intercepting parameter gestures.
+let touchHelpTimer, touchHelpHide, touchHelpGesture=null, touchHelpSelect=null;
+function clearTouchHelp(){
+ clearTimeout(touchHelpTimer);clearTimeout(touchHelpHide);
+ const tip=E('tip75');if(tip)tip.hidden=true;
+}
+function touchHelpTarget(target){
+ if(!target||!ui.contains(target))return null;
+ const n=target.closest?.('[data-source],.fx75toggle')||target.closest?.(controlSelector);
+ if(n)return target;
+ return target.closest?.('label')?.querySelector('input,select,button')||null;
+}
+function queueTouchHelp(target,x,y,delay=130){
+ clearTimeout(touchHelpTimer);clearTimeout(touchHelpHide);
+ touchHelpTimer=setTimeout(()=>{
+  if(!target?.isConnected)target=touchHelpTarget(document.elementFromPoint(x,y));
+  if(!target||!ui.contains(target)||target.closest('#helpLanguageButton'))return;
+  showContext({target});
+  const tip=E('tip75');
+  if(tip&&!tip.hidden)touchHelpHide=setTimeout(()=>{tip.hidden=true},5500);
+ },delay);
+}
+document.addEventListener('pointerdown',e=>{
+ clearTouchHelp();touchHelpGesture=null;touchHelpSelect=null;
+ if(e.pointerType!=='touch'&&e.pointerType!=='pen')return;
+ const target=touchHelpTarget(e.target);
+ if(!target||target.closest('#helpLanguageButton'))return;
+ touchHelpSelect=target.closest('select');
+ touchHelpGesture={id:e.pointerId,target,x:e.clientX,y:e.clientY};
+ queueTouchHelp(target,e.clientX,e.clientY,200);
+},true);
+document.addEventListener('pointerup',e=>{
+ if(touchHelpGesture?.id!==e.pointerId)return;
+ const g=touchHelpGesture;touchHelpGesture=null;
+ queueTouchHelp(g.target,g.x,g.y);
+},true);
+document.addEventListener('pointercancel',e=>{
+ if(touchHelpGesture?.id===e.pointerId){touchHelpGesture=null;clearTouchHelp();}
+},true);
+document.addEventListener('scroll',()=>{touchHelpGesture=null;clearTouchHelp()},true);
+ui.addEventListener('change',e=>{
+ if(e.target===touchHelpSelect){
+  clearTimeout(touchHelpTimer);queueTouchHelp(e.target,0,0);
+  touchHelpSelect=null;
+ }
+},true);
+window.addEventListener('mutationlanguage',()=>{touchHelpGesture=null;touchHelpSelect=null;clearTouchHelp()});
 })();
 </script>
 <style>#manual97[open]{display:flex;flex-direction:column;overflow:hidden;height:min(82vh,850px);width:min(1040px,94vw)}#manual97 header{position:static;flex:none}#manual97>nav{display:flex;gap:8px;padding:10px 24px;border-bottom:1px solid #66543d}#manual97 article{overflow:auto;min-height:0;flex:1;scroll-behavior:smooth}#manual97 article nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px;margin:12px 0 24px}#manual97 article nav button{text-align:left}#manual97 button[aria-pressed=true]{background:#a77c43;color:#171614}#manual97 details{border-bottom:1px solid #554b3d;padding:9px 0}#manual97 summary{cursor:pointer;color:#d7ad72}#manual97 h2{scroll-margin-top:12px}#manual97 header input{flex:1;min-width:120px}@media(max-width:600px){#manual97 article{padding:10px 14px}#manual97>nav{padding:8px 14px}}</style>
@@ -14546,7 +14593,6 @@ async function decodeSample321(file){
  #retro57#retro57 #rhead #projectQuick330,#fullScreen320{min-height:44px!important}
  #retro57#retro57 #rseq #rsteps button,#retro57#retro57 #rseq .drumCells151 button{min-height:32px!important}
  #retro57#retro57 #rmix :is(button,input[type=range]){min-height:28px!important}
- #tip75{display:none!important}
 }
 @media(max-width:850px){#retro57#retro57 #rhead{gap:6px!important}#retro57#retro57 #rhead #globalActions81{gap:5px!important}#retro57#retro57 #rhead #projectQuick330{margin-left:0!important}}
 </style>
@@ -14874,7 +14920,7 @@ html,body{background:#e8d8c0!important;color:#39291e!important}
 </style>
 
 <style id="warm342">
-#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57 #rhead #rbrand small:after{content:" · WARM BETA 13"!important}
+#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57 #rhead #rbrand small:after{content:" · WARM BETA 14"!important}
 #retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57 #rwork .u300fields{grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr))!important;gap:8px 14px!important;align-items:start!important}
 #retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57 #rwork .u300fields label:has(input[type=range]){grid-template-columns:minmax(0,1fr) 6ch!important;grid-template-rows:minmax(32px,auto) 26px!important;align-items:center!important;margin:0!important;min-height:0!important}
 #retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57#retro57 #rwork .u300fields label>span{overflow-wrap:normal!important;word-break:normal!important}

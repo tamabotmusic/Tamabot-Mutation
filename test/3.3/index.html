@@ -14632,7 +14632,7 @@ function recoverProject330(b){
 }
 function safeScene330(s){
  if(!validScene(s)||Array.isArray(s.values))throw Error('Invalid project scene');
- const safe=Object.create(null),allowed=new Map(controls().map(e=>[e.id,e]));
+ const safe=Object.create(null),allowed=new Map([...controls(),...stereoControls87.querySelectorAll('input,select'),...gainControls88.querySelectorAll('input')].map(e=>[e.id,e]));
  for(const [id,v] of Object.entries(s.values)){
   const e=allowed.get(id);if(!e)continue;
   if(e.type==='checkbox'){if(typeof v!=='boolean'&&v!==0&&v!==1)throw Error('Invalid project switch: '+id);safe[id]=!!v}

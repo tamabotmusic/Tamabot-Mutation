@@ -13061,7 +13061,7 @@ const essential=mk('button'), all=mk('button');for(const b of [essential,all,cle
 essential.dataset.help106='uxEssential';all.dataset.help106='uxAll';search.dataset.help106='uxSearch';jump.dataset.help106='uxJump';clear.dataset.help106='uxClear';
 search.type='search';search.autocomplete='off';search.spellcheck=false;count.setAttribute('role','status');count.setAttribute('aria-live','polite');empty.setAttribute('role','status');
 modes.append(essential,all);bar.append(scope,modes,search,clear,jump,count);
-let mode='essential',query='',focused=null,context='',modules=[],pending=false,previousOptions='';
+let mode='all',query='',focused=null,context='',modules=[],pending=false,previousOptions='';
 try{if(localStorage.getItem('mutationUX173')==='all')mode='all'}catch{}
 const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const key=m=>m.dataset.block128||m.id||normalize(m.querySelector('h3')?.textContent);
@@ -13106,13 +13106,13 @@ function localize(){
 function apply(){
  const page=work.dataset.page||'';
  const q=normalize(query), terms=q.split(/\s+/).filter(Boolean);
- modes.hidden=!modules.some(m=>secondary(page,key(m)));
+ modes.hidden=true;
  let n=0,hiddenAdvanced=0;
  const linked=new Set(['assign','memory','locks']);
  const needTrackSelector=page==='LIBRARY'&&(q?modules.some(m=>linked.has(key(m))&&terms.every(t=>searchable(m).includes(t))):focused!==null&&modules[focused]&&linked.has(key(modules[focused])));
  for(const [i,m] of modules.entries()){
   const k=key(m),adv=secondary(page,k),haystack=q?searchable(m):'',matches=!q||terms.every(t=>haystack.includes(t));
-  let show=(q?matches:focused!==null?i===focused:mode==='all'||!adv)||(needTrackSelector&&k==='edit');
+  let show=(q?matches:focused!==null?i===focused:true)||(needTrackSelector&&k==='edit');
   m.classList.toggle('ux173hidden',!show);m.classList.toggle('ux173advanced',adv);
   if(show)n++;else if(adv&&!q&&focused===null)hiddenAdvanced++;
  }
@@ -14672,4 +14672,17 @@ body:has(#retro57){background:#181613!important}
 }
 @media(max-width:1050px){#retro57#retro57 #rside{grid-template-columns:repeat(7,minmax(112px,1fr))!important;overflow-x:auto!important}}
 @media(pointer:coarse){#retro57#retro57 #rseq #rsteps button{min-height:36px!important}}
+</style>
+
+<style id="workstation402">
+#retro57#retro57 #ux173bar .ux173modes{display:none!important}
+#retro57#retro57 #rnav{gap:4px!important;flex-wrap:wrap!important}
+#retro57#retro57 #rnav button{flex:1 1 auto!important;min-width:72px!important;border-radius:6px!important}
+#retro57#retro57 #rnav button[aria-selected=true]{background:#e4b477!important;color:#211a13!important;border-color:#e4b477!important}
+#retro57#retro57 #rbody #rwork>.rmodule>h3{font-size:13px!important;letter-spacing:.045em!important;color:#e4b477!important}
+#retro57#retro57 #rbody #rwork .rfield>span{font-size:12px!important;line-height:1.35!important}
+#retro57#retro57 #rbody #rwork>#ux173bar{position:sticky!important;top:0!important;z-index:16!important}
+#retro57#retro57 #ux173bar :is(input,select,button){min-height:36px!important}
+#retro57#retro57 #rwork .graph303{background:#211c17!important;border-color:#514538!important}
+@media(min-width:1051px){#retro57#retro57.studioFocusOn{grid-template-rows:auto auto minmax(0,1fr)!important;grid-template-areas:"head head" "tracks nav" "tracks rack"!important}}
 </style>

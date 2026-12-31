@@ -1,12 +1,18 @@
 # TAMABOT MUTATION
 
-**Latest official version: 3.3 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
+**Latest official version: 4.0 — Multimotor Sample Synthesis & Performance · Web instrument by Tamabot**
 
-**EN:** 3.3 is the current official release. **ES:** 3.3 es la versión oficial actual. **FR :** 3.3 est la version officielle actuelle.
+**EN:** 4.0 is the current official release. **ES:** 4.0 es la versión oficial actual. **FR :** 4.0 est la version officielle actuelle.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 3.3 HTML**](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 4.0 HTML**](./Tamabot_Mutation_v4.0.html) · [Previous 3.3](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 4.0 / Novedades de 4.0 / Nouveautés de la 4.0
+
+- **EN:** Redesigned warm interface, vertical mixer and track selection, compact modules, improved touch contextual help and trilingual manual with song-mode instructions. Existing synthesis and multichannel audio routing retained. Safari and Firefox on iPhone and a 3.1 project validated by the developer; physical MIDI, DAW recording and extended performance tests remain pending.
+- **ES:** Interfaz cálida rediseñada, mezclador vertical y selección de pistas, módulos compactos, ayuda táctil y manual trilingüe con instrucciones del modo canción. Se conservan la síntesis y el enrutamiento multipista. Safari y Firefox en iPhone y un proyecto 3.1 validados por el desarrollador; pendientes MIDI físico, grabación en DAW y rendimiento prolongado.
+- **FR :** Interface chaleureuse repensée, mixeur vertical et sélection des pistes, modules compacts, aide tactile et manuel trilingue avec instructions du mode chanson. Synthèse et routage multipiste conservés. Safari et Firefox sur iPhone et un projet 3.1 validés par le développeur ; MIDI physique, enregistrement DAW et performances prolongées restent à vérifier.
 
 ## New in 3.3 / Novedades de 3.3 / Nouveautés de la 3.3
 

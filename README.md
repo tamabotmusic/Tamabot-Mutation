@@ -8,6 +8,25 @@
 
 [**Download the official 4.0 HTML**](./Tamabot_Mutation_v4.0.html) · [Previous 3.3](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
 
+## 4.1 Preview — Style adaptation / Adaptación por estilo / Adaptation par style
+
+[Open / Abrir / Ouvrir 4.1 Preview](https://tamabotmusic.github.io/Tamabot-Mutation/style-adaptation-4.1-preview.html)
+
+- **EN:** Optional global Style adaptation (ON by default). Full adapts rhythm, internal tempo, sonic profile and FX, and selects a genre-appropriate scale/progression when harmony is Auto and the relevant locks are open. The tonic never changes. Sound only keeps rhythm, tempo and harmony; Rhythm only keeps sound, FX and harmony. OFF forces Rhythm only for subsequent changes without reverting earlier edits; reactivation restores the previous mode. 241 genre profiles target deep bass and optional sub-oscillator reinforcement, punchy native drums and percussion, and contrasting melodic envelopes, filters and FX. Source quality, engine, Auto optimize, Amount and locks affect the result. The integrated guide and contextual help cover the new controls. This preview is separate from official 4.0.
+- **ES:** Adaptación por estilo global opcional (ON por defecto). Completo adapta ritmo, tempo interno, perfil sonoro y FX y selecciona escala/progresión según el género cuando la armonía está en Auto y los bloqueos correspondientes están abiertos. Nunca cambia la tónica. Solo sonido conserva ritmo, tempo y armonía; Solo ritmo conserva sonido, FX y armonía. OFF fuerza Solo ritmo en cambios posteriores, sin deshacer los anteriores; al reactivar se recupera el modo anterior. Los 241 perfiles buscan bajos profundos con refuerzo subgrave opcional, batería y percusión nativas con pegada y envolventes melódicas, filtros y efectos contrastados. El sample, motor, Auto optimize, Amount y bloqueos influyen en el resultado. Guía integrada y ayuda contextual actualizadas. Versión de prueba independiente de la 4.0 oficial.
+- **FR :** Adaptation globale par style facultative (ON par défaut). Complet adapte rythme, tempo interne, profil sonore et effets, et choisit une gamme/progression adaptée au genre si l’harmonie est en Auto et les verrous concernés sont ouverts. La tonique ne change jamais. Son seul conserve rythme, tempo et harmonie ; Rythme seul conserve son, effets et harmonie. OFF impose Rythme seul pour les changements suivants sans annuler les précédents ; la réactivation rétablit le mode précédent. Les 241 profils visent des basses profondes avec renfort sub optionnel, des batteries et percussions natives percutantes et des enveloppes mélodiques, filtres et effets contrastés. Le sample, le moteur, Auto optimize, Amount et les verrous influencent le résultat. Guide intégré et aide contextuelle actualisés. Préversion distincte de la 4.0 officielle.
+
+**Verification / Verificación / Vérification:** Automated checks cover all 241 profiles, unchanged tonic, valid scale/progression, differing Drum & Bass and Ambient profiles, rhythmic-only pitch/source preservation and harmonic locks. Listening and extended device/DAW validation remain pending.
+
+## Documentation release checklist / Lista de control documental / Liste de contrôle documentaire
+
+For each future development preview and official release / Para cada futura versión de prueba y oficial / Pour chaque future préversion et version officielle:
+
+- [ ] Update the integrated manual for new and changed features in EN/ES/FR. / Actualizar manual integrado en EN/ES/FR. / Actualiser le manuel intégré en EN/ES/FR.
+- [ ] Update contextual and touch help, control reference, labels and tooltips in all three languages. / Actualizar ayuda contextual y táctil, referencia de controles, etiquetas y ayudas en los tres idiomas. / Actualiser l’aide contextuelle et tactile, la référence des commandes, les libellés et les infobulles dans les trois langues.
+- [ ] Record additions, changes, fixes and known limitations in the trilingual README release history. / Registrar novedades, cambios, correcciones y límites conocidos en el historial trilingüe del README. / Consigner nouveautés, changements, corrections et limites connues dans l’historique trilingue du README.
+- [ ] Verify language selection, manual search and contextual help on desktop and touch devices; record tests and outstanding checks before official publication. / Verificar idioma, búsqueda y ayuda en ordenador y dispositivos táctiles; documentar pruebas y pendientes antes de publicar oficialmente. / Vérifier langue, recherche et aide sur ordinateur et appareils tactiles ; consigner les tests et les vérifications restantes avant publication officielle.
+
 ## New in 4.0 / Novedades de 4.0 / Nouveautés de la 4.0
 
 - **EN:** Redesigned warm interface, vertical mixer and track selection, compact modules, improved touch contextual help and trilingual manual with song-mode instructions. Existing synthesis and multichannel audio routing retained. Safari and Firefox on iPhone and a 3.1 project validated by the developer; physical MIDI, DAW recording and extended performance tests remain pending.
@@ -93,7 +112,7 @@ Validated from Preview 5. Previous official releases remain available; developme
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 3.0 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 4.0 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 

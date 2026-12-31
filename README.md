@@ -8,6 +8,16 @@
 
 [**Download the official 4.1 HTML**](./Tamabot_Mutation_v4.1.html) · [Previous 4.0](./Tamabot_Mutation_v4.0.html) · [Previous 3.3](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
 
+## 4.2 Preview — Source pitch / Afinación de fuente / Hauteur de la source
+
+[Open / Abrir / Ouvrir 4.2 Preview](https://tamabotmusic.github.io/Tamabot-Mutation/source-pitch-4.2-preview.html)
+
+- **EN:** Independent source transposition from −36 to +36 semitones, with octave and zero buttons in the Smart Sample Editor. Applies to subsequent notes and auditions using the selected source, including individual oscillator sources. Duration, BPM, KEY, progression and original source audio/analysis remain unchanged. The source setting is independent of Smart controls, mutation and scenes, and is saved with the project (older projects default to zero). Extreme granular shifts may create artifacts; the secondary source in cross synthesis is timbral material rather than a separate pitched voice.
+- **ES:** Transposición independiente por sample de −36 a +36 semitonos, con botones de octava y cero en Smart Sample Editor. Se aplica a las siguientes notas y preescuchas de la fuente, incluidos los osciladores con fuente individual. Duración, BPM, tónica, progresión, audio original y análisis se conservan. Es independiente de Smart, mutación y escenas, y se guarda en el proyecto (proyectos antiguos: cero). Los extremos pueden producir artefactos granulares; la fuente secundaria de la síntesis cruzada aporta timbre, no una voz con afinación separada.
+- **FR :** Transposition indépendante par sample de −36 à +36 demi-tons, boutons d’octave et zéro dans Smart Sample Editor. Appliquée aux notes et préécoutes suivantes utilisant cette source, y compris les oscillateurs à source individuelle. Durée, BPM, tonique, progression, audio original et analyse restent inchangés. Indépendante des commandes Smart, de la mutation et des scènes ; enregistrée dans le projet (anciens projets : zéro). Les extrêmes peuvent produire des artefacts granulaires ; la source secondaire de la synthèse croisée apporte du timbre, pas une voix accordée séparément.
+
+Automated tests: transposition frequency and identical sample length at nine settings, per-source and region inheritance, project-state compatibility, script parsing and 241 existing style/harmony profiles. Physical-device listening and long-session validation remain pending. Official 4.1 is unchanged.
+
 ## New in 4.1 — Style adaptation / Adaptación por estilo / Adaptation par style
 
 [Open / Abrir / Ouvrir 4.1](https://tamabotmusic.github.io/Tamabot-Mutation/)

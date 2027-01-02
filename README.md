@@ -1,16 +1,26 @@
 # TAMABOT MUTATION
 
-**Latest official version: 4.3 — Independent samples & streamlined workflow · Web instrument by Tamabot**
+**Latest official version: 4.5 — Generative & free composition · Web instrument by Tamabot**
 
-**EN:** 4.3 is the current official release, approved by Tamabot on 31 December 2026. **ES:** 4.3 es la versión oficial actual, validada por Tamabot el 31 de diciembre de 2026. **FR :** 4.3 est la version officielle actuelle, validée par Tamabot le 31 décembre 2026.
+**EN:** 4.5 is the current official release, approved by Tamabot on 2 January 2027. **ES:** 4.5 es la versión oficial actual, validada por Tamabot el 2 de enero de 2027. **FR :** 4.5 est la version officielle actuelle, validée par Tamabot le 2 janvier 2027.
 
 [Open the instrument](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Tamabot on Bandcamp](https://tamabot.bandcamp.com/)
 
-[**Download the official 4.3 HTML**](./Tamabot_Mutation_v4.3.html) · [Previous official 4.1](./Tamabot_Mutation_v4.1.html) · [Previous 4.0](./Tamabot_Mutation_v4.0.html) · [Previous 3.3](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+[**Download the official 4.5 HTML**](./Tamabot_Mutation_v4.5.html) · [Previous official 4.3](./Tamabot_Mutation_v4.3.html) · [Previous official 4.1](./Tamabot_Mutation_v4.1.html) · [Previous 4.0](./Tamabot_Mutation_v4.0.html) · [Previous 3.3](./Tamabot_Mutation_v3.3.html) · [Previous 3.2.1](./Tamabot_Mutation_v3.2.1.html) · [Previous 3.2](./Tamabot_Mutation_v3.2.html) · [Previous 3.1](./Tamabot_Mutation_v3.1.html) · [Previous 3.0](./Tamabot_Mutation_v3.0.html) · [Previous 2.0](./Tamabot_Mutation_v2.0.html) · [Previous 1.6.4](./Tamabot_Mutation_v1.6.4.html) · [Previous 1.6.3](./Tamabot_Mutation_v1.6.3.html) · [Previous 1.6.2](./Tamabot_Mutation_v1.6.2.html) · [Previous 1.6.1](./Tamabot_Mutation_v1.6.1.html) · [Previous 1.6](./Tamabot_Mutation_v1.6.html) · [Archived 1.5.3](https://tamabotmusic.github.io/Tamabot-Mutation/archive/1.5.3/)
+
+## New in 4.5 — Generative & free composition / Composición generativa y libre / Composition générative et libre
+
+[Open / Abrir / Ouvrir 4.5](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Standalone HTML](./Tamabot_Mutation_v4.5.html) · [Archived 4.4.2 Preview](./note-editor-4.4-preview.html)
+
+- **EN:** The collapsible tonal note editor supports AUTO, FREE (original chromatic notes) and HARMONIC (adaptation to project harmony without rewriting authored pitches), with polyphonic steps, velocity, duration, microtiming, MIDI STEP REC and LIVE REC. Drum Kit (kick, snare and hi-hat) and Perc FX use AUTO, MANUAL or HYBRID, with velocity, probability, ratchet, swing and microtiming; MIDI Learn is available for Drum Kit. Under SOURCE BANK, GENERATIVE selects AUTO on all tracks, while FREE selects FREE on tonal tracks and MANUAL on percussion. Neither erases the other pattern; individual modes can be overridden. An empty manual track stays silent. Explicitly selected track lengths stay fixed when changing style; use AUTO/FIXED LENGTH or APPLY PHRASES to restore automatic style lengths in GENERATIVE. FREE protects all lengths, and style changes preserve subdivisions. The AUTO sequencer distinguishes probability from actual scheduled triggers and rests. Physical Space toggles internal PLAY/STOP when not editing a control. Projects and scenes retain composition mode, length preferences and authored patterns; the previous official 4.3 and Preview remain available.
+- **ES:** El editor tonal desplegable admite AUTO, FREE (notas cromáticas originales) y HARMONIC (adaptación a la armonía sin reescribir alturas propias), pasos polifónicos, velocidad, duración, microtiming y grabación MIDI STEP REC y LIVE REC. Drum Kit (bombo, caja y charles) y Perc FX admiten AUTO, MANUAL o HYBRID, con velocidad, probabilidad, ratchet, swing y microtiming; Drum Kit dispone de MIDI Learn. Bajo SOURCE BANK, GENERATIVE activa AUTO en todas las pistas y FREE activa FREE en las tonales y MANUAL en percusión, sin borrar los patrones. Los modos individuales siguen siendo seleccionables; una pista manual vacía no suena. Las longitudes elegidas manualmente se mantienen al cambiar de estilo; LONGITUD AUTO/FIJA o APPLY PHRASES permiten recuperar la adaptación en GENERATIVE. FREE protege todas las longitudes y el estilo conserva las divisiones. El secuenciador AUTO distingue la probabilidad de los disparos programados y silencios. La barra espaciadora física alterna PLAY/STOP interno cuando no se está editando un control. Proyectos y escenas conservan modo de composición, preferencias de longitud y patrones propios; la 4.3 oficial anterior y la Preview permanecen disponibles.
+- **FR :** L’éditeur tonal repliable propose AUTO, FREE (notes chromatiques originales) et HARMONIC (adaptation à l’harmonie du projet sans réécrire les hauteurs personnelles), pas polyphoniques, vélocité, durée, microtiming et enregistrement MIDI STEP REC et LIVE REC. Drum Kit (grosse caisse, caisse claire et charleston) et Perc FX proposent AUTO, MANUAL ou HYBRID, avec vélocité, probabilité, ratchet, swing et microtiming ; Drum Kit propose MIDI Learn. Sous SOURCE BANK, GENERATIVE sélectionne AUTO sur toutes les pistes, FREE sélectionne FREE sur les pistes tonales et MANUAL sur les percussions, sans effacer les motifs. Les modes individuels restent sélectionnables ; une piste manuelle vide reste silencieuse. Les longueurs choisies manuellement sont conservées lors des changements de style ; LONGUEUR AUTO/FIXE ou APPLY PHRASES rétablit les longueurs par style en GENERATIVE. FREE protège toutes les longueurs et les divisions restent inchangées lors des changements de style. Le séquenceur AUTO distingue probabilités, déclenchements programmés et silences. La barre d’espace physique alterne PLAY/STOP interne hors saisie d’un contrôle. Les projets et scènes conservent le mode de composition, préférences de longueur et motifs personnels ; la 4.3 officielle précédente et la Preview restent disponibles.
+
+**Verification / Verificación / Vérification:** Approved 4.4.2 Preview promoted without functional changes. Automated checks: syntax of all 52 inline scripts, absolute MIDI pitches, polyphony, retained harmonic notes, drum overrides, MIDI capture simulation, Space transport, composition modes, length protection, subdivisions, state restoration and legacy defaults. Chrome interactive checks: bass sequencer, manual notes, mode changes, 34 steps at 1/8 across Drum & Bass and Reggae, full-width Source Bank selector and integrated manual. Integrated manual, onboarding and contextual help updated in EN/ES/FR. Physical MIDI hardware, iPad/iPhone and long-session testing remain unverified. Audible note duration and pitch may depend on the source/engine; external MIDI clock controls its own transport.
 
 ## New in 4.3 — Sample workflow / Ergonomía de samples / Ergonomie des samples
 
-[Open / Abrir / Ouvrir 4.3](https://tamabotmusic.github.io/Tamabot-Mutation/) · [Archived 4.3 Preview](./sample-workflow-4.3-preview.html)
+[Open / Abrir / Ouvrir archived 4.3](https://tamabotmusic.github.io/Tamabot-Mutation/Tamabot_Mutation_v4.3.html) · [Archived 4.3 Preview](./sample-workflow-4.3-preview.html)
 
 - **EN:** SMART SAMPLE EDITOR separates the sample to edit from the region editing scope. The optional ASSIGN SAMPLE TO TRACK button opens a separate destination selector and requires confirmation; no assignment is made by selecting a sample or changing the region scope. SOUND → Track source remains the main workflow. The oscillator source labels distinguish independent layers from the track source; explicit layer sources retain priority. Mixer labels display the sample name or the number of distinct samples; tap to view complete names, active oscillator and drum-lane mappings, and the track assignment mode. AUTO/MULTI lists possible candidates. The mixer popup is read-only.
 - **ES:** SMART SAMPLE EDITOR separa el sample que editar del ámbito de edición de regiones. El botón opcional ASIGNAR SAMPLE A PISTA abre un selector de destino independiente y requiere confirmación; elegir un sample o un ámbito de edición no lo asigna. SOUND → Sample de pista sigue siendo el flujo principal. Los controles de osciladores distinguen los samples independientes del sample de pista; las fuentes específicas conservan prioridad. El mezclador muestra el nombre o el número de samples distintos; pulsa para consultar nombres completos, osciladores activos, líneas de batería y modo de asignación. AUTO/MULTI muestra las fuentes posibles. La ventana del mezclador es de consulta.
@@ -140,37 +150,37 @@ Validated from Preview 5. Previous official releases remain available; developme
 - **ES:** JavaScript con formato legible y sin minificar. Misma versión 1.5.3 del instrumento.
 - **FR :** JavaScript mis en forme et non minifié pour faciliter la lecture. Même version 1.5.3 de l’instrument.
 
-The main online instrument uses the official 4.3 `index.html`. The readable file above is the previous 1.5.3 version.
+The main online instrument uses the official 4.5 `index.html`. The readable file above is the previous 1.5.3 version.
 
 ## English
 
-A generative audio instrument for the browser, with sampling, granular synthesis, sequencing, effects and MIDI input.
+A generative and free-composition audio instrument for the browser, with sampling, granular synthesis, sequencing, effects and MIDI input.
 
 1. Open `index.html` in a modern browser or use the online link.
 2. Open the in-app Guide for controls and examples.
-3. Choose a style, select a track and press Play. Your browser may require an initial click to allow audio.
+3. Choose GENERATIVE or FREE under SOURCE BANK, then a style and track. In FREE, enter your notes first; then press Play. Your browser may require an initial click to allow audio.
 4. Save projects from the instrument interface.
 
 For MIDI, enable the input and select your MIDI port. Route your DAW to a virtual or physical MIDI port. See the in-app Audio/MIDI guide for setup and audio routing.
 
 ## Español
 
-Instrumento de audio generativo para navegador con samples, síntesis granular, secuenciación, efectos y entrada MIDI.
+Instrumento de audio generativo y de composición libre para navegador con samples, síntesis granular, secuenciación, efectos y entrada MIDI.
 
 1. Abre `index.html` en un navegador moderno o utiliza el enlace en línea.
 2. Consulta la guía integrada para conocer los controles y ejemplos.
-3. Elige un estilo, selecciona una pista y pulsa Play. El navegador puede requerir un primer clic para permitir el audio.
+3. Elige GENERATIVE o FREE bajo SOURCE BANK, un estilo y una pista. En FREE, introduce primero tus notas; después pulsa Play. El navegador puede requerir un primer clic para permitir el audio.
 4. Guarda los proyectos desde la interfaz.
 
 Para MIDI, activa la entrada y selecciona el puerto. Envía MIDI desde tu DAW a un puerto virtual o físico. Consulta la guía Audio/MIDI integrada para configurar el enrutamiento.
 
 ## Français
 
-Instrument audio génératif pour navigateur avec échantillonnage, synthèse granulaire, séquençage, effets et entrée MIDI.
+Instrument audio génératif et de composition libre pour navigateur avec échantillonnage, synthèse granulaire, séquençage, effets et entrée MIDI.
 
 1. Ouvrez `index.html` dans un navigateur récent ou utilisez le lien en ligne.
 2. Consultez le guide intégré pour découvrir les commandes et les exemples.
-3. Choisissez un style, sélectionnez une piste et appuyez sur Play. Un premier clic peut être nécessaire pour autoriser l’audio.
+3. Choisissez GENERATIVE ou FREE sous SOURCE BANK, un style et une piste. En FREE, saisissez d’abord vos notes ; puis appuyez sur Play. Un premier clic peut être nécessaire pour autoriser l’audio.
 4. Enregistrez les projets depuis l’interface.
 
 Pour le MIDI, activez l’entrée et sélectionnez le port. Envoyez le MIDI de votre DAW vers un port virtuel ou physique. Consultez le guide Audio/MIDI intégré pour le routage.
